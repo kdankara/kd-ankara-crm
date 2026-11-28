@@ -14,7 +14,7 @@ const fadeIn = {
 export default function Privacy() {
     useSEO(
         'Gizlilik Politikası | KD Ankara Kentsel Dönüşüm',
-        'KD Ankara Kentsel Dönüşüm Strateji Merkezi Gizlilik Politikası. Kullanıcı verilerinin nasıl toplandığı ve korunduğu hakkında bilgilendirme.'
+        'KD Ankara - Kentsel Dönüşüm Danışmanlığı Gizlilik Politikası. Kullanıcı verilerinin nasıl toplandığı ve korunduğu hakkında bilgilendirme.'
     );
 
     return (

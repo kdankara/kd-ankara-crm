@@ -52,7 +52,7 @@ export default function Land() {
                         <h2 className="text-3xl font-bold text-primary-900 mb-8 text-center">Ankara'da Arsa Geliştirme: Teknik Yaklaşım ve İmar Mevzuatı</h2>
                         <div className="space-y-6 leading-relaxed">
                             <p>
-                                Bir arsanın değeri sadece m² büyüklüğüyle değil, o arsa üzerine yapılabilecek <strong>toplam inşaat alanı (emsal)</strong> ve kullanım fonksiyonuyla belirlenir. Ankara Büyükşehir Belediyesi ve ilçe belediyelerinin (Çankaya, Yenimahalle, Gölbaşı vb.) güncel imar planı notları, arsanızın kaderini tayin eder. <strong>KD Ankara Strateji Merkezi</strong> olarak biz, arsanızı klasik bir emlak değerlendirmesinin ötesinde, bir "proje geliştirme" vizyonuyla ele alıyoruz.
+                                Bir arsanın değeri sadece m² büyüklüğüyle değil, o arsa üzerine yapılabilecek <strong>toplam inşaat alanı (emsal)</strong> ve kullanım fonksiyonuyla belirlenir. Ankara Büyükşehir Belediyesi ve ilçe belediyelerinin (Çankaya, Yenimahalle, Gölbaşı vb.) güncel imar planı notları, arsanızın kaderini tayin eder. <strong>KD Ankara Kentsel Dönüşüm Danışmanlığı</strong> olarak biz, arsanızı klasik bir emlak değerlendirmesinin ötesinde, bir "proje geliştirme" vizyonuyla ele alıyoruz.
                             </p>
                             <p>
                                 Özellikle <strong>İncek, Beytepe, Bağlıca ve Çayyolu</strong> gibi gelişim akslarında yer alan arsalar için; KAKS (emsal), TAKS (taban alanı), çekme mesafeleri ve kot farklarından doğan kazanımları hesaplıyoruz. Arsanızın ticari, konut veya karma kullanım opsiyonlarını "En İyi ve En Verimli Kullanım Analizi" (Highest and Best Use Analysis) metodolojisiyle raporluyoruz.

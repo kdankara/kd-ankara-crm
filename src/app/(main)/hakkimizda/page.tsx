@@ -44,7 +44,7 @@ export default function About() {
                             <span className="text-accent">Veri ve Güvenle</span> İnşa Ediyoruz
                         </h1>
                         <p className="text-lg md:text-xl text-gray-300 leading-relaxed max-w-3xl mx-auto">
-                            KD Ankara Strateji Merkezi, klasik bir danışmanlık firmasının ötesinde; mülk sahipleri, yatırımcılar ve yükleniciler için bilimsel veriyi şeffaflıkla birleştiren bir kentsel dönüşüm yönetim ofisidir.
+                            KD Ankara - Kentsel Dönüşüm Danışmanlığı, klasik bir danışmanlık firmasının ötesinde; mülk sahipleri, yatırımcılar ve yükleniciler için bilimsel veriyi şeffaflıkla birleştiren bir kentsel dönüşüm yönetim ofisidir.
                         </p>
                     </motion.div>
                 </div>
@@ -58,7 +58,7 @@ export default function About() {
                             <h2 className="text-3xl font-bold text-primary-900 mb-6">Biz Kimiz? Tecrübemiz ve Ankara Vizyonumuz</h2>
                             <div className="space-y-4 text-gray-600 leading-relaxed text-lg">
                                 <p>
-                                    <strong>KD Ankara</strong>, Ankara'nın mimari kimliğini koruyarak, deprem güvenliği yüksek ve modern yaşam alanları oluşturma vizyonuyla yola çıkmış bir strateji merkezidir. Yıllar içinde edindiğimiz derin tecrübe ile özellikle <strong>Çankaya, Yenimahalle ve Keçiören</strong> gibi Ankara'nın köklü ilçelerindeki imar mevzuatlarına ve bölgesel dönüşüm dinamiklerine en ince ayrıntısına kadar hakimiz.
+                                    <strong>KD Ankara</strong>, Ankara'nın mimari kimliğini koruyarak, deprem güvenliği yüksek ve modern yaşam alanları oluşturma vizyonuyla yola çıkmış bir kentsel dönüşüm danışmanlık merkezidir. Yıllar içinde edindiğimiz derin tecrübe ile özellikle <strong>Çankaya, Yenimahalle ve Keçiören</strong> gibi Ankara'nın köklü ilçelerindeki imar mevzuatlarına ve bölgesel dönüşüm dinamiklerine en ince ayrıntısına kadar hakimiz.
                                 </p>
                                 <p>
                                     Kentsel dönüşüm süreci, sadece eski bir binanın yıkılıp yenisinin yapılması değil; binlerce ailenin geleceğinin, birikiminin ve güvenliğinin yeniden kurgulanmasıdır. Bu sorumluluğun bilincinde olarak, "mülk sahibi odaklı" bir yaklaşım benimsiyoruz. Teknik kadromuzda yer alan <strong>lisanslı değerleme uzmanları, mimarlar ve kentsel dönüşüm hukukçuları</strong> ile her projeyi adeta bir laboratuvar titizliğiyle inceliyoruz.
@@ -153,7 +153,7 @@ export default function About() {
                             </div>
                             <h2 className="text-2xl font-bold mb-6 text-primary-900">Vizyonumuz</h2>
                             <p className="text-gray-600 leading-relaxed relative z-10 text-lg">
-                                Türkiye'de "Kentsel Dönüşüm Danışmanlığı" denildiğinde, geliştirdiğimiz analitik yöntemler ve veri odaklı yaklaşımlar ile akla gelen ilk strateji merkezi olmak. Ankara'dan başlayarak, bilimin ve teknolojinin ışığında güvenli kentler inşa edilmesine öncülük eden bir marka haline gelmek.
+                                Türkiye'de "Kentsel Dönüşüm Danışmanlığı" denildiğinde, geliştirdiğimiz analitik yöntemler ve veri odaklı yaklaşımlarla akla gelen ilk danışmanlık markası olmak. Ankara'dan başlayarak, bilimin ve teknolojinin ışığında güvenli kentler inşa edilmesine öncülük eden bir marka haline gelmek.
                             </p>
                         </motion.div>
                     </div>
@@ -166,7 +166,7 @@ export default function About() {
                 <div className="container mx-auto px-4 relative z-10">
                     <motion.div {...fadeInUp} className="text-center max-w-3xl mx-auto mb-20">
                         <h2 className="text-3xl md:text-4xl font-bold mb-6 text-white">Bizi Biz Yapan Değerlerimiz</h2>
-                        <p className="text-primary-200 text-lg">KD Ankara Strateji Merkezi, ticari başarının ötesinde toplumsal bir sorumluluğu temsil eder.</p>
+                        <p className="text-primary-200 text-lg">KD Ankara, ticari başarının ötesinde toplumsal bir sorumluluğu temsil eder.</p>
                     </motion.div>
 
                     <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">

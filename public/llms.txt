@@ -1,47 +1,69 @@
-# KD Ankara - Kentsel Dönüşüm Strateji Merkezi
+# KD Ankara - Kentsel Dönüşüm Danışmanlığı
 
-> Ankara'da kentsel dönüşüm, emsal ve imar analizi, arsa payı değerlendirmesi ve müteahhit teklif karşılaştırma danışmanlığı.
+> Ankara'da mülk sahipleri, site yönetimleri ve arsa sahipleri için bağımsız kentsel dönüşüm danışmanlığı, imar/emsal analizi, arsa payı değerleme ve müteahhit teklif karşılaştırma hizmeti.
 
-KD Ankara, mülk sahipleri, yatırımcılar ve yükleniciler için veriye dayalı, şeffaf kentsel dönüşüm danışmanlık hizmetleri sunar.
+KD Ankara (kurucu: Göktuğ Usta), bir inşaat veya müteahhitlik firması değildir; asla inşaat yapmaz. Yalnızca hak sahiplerinin menfaatini koruyan, veriye dayalı ve %100 bağımsız bir kentsel dönüşüm danışmanlık merkezidir. 6306 sayılı kanun kapsamındaki riskli yapı tespitinden kat karşılığı sözleşme denetimine, şerefiye analizinden malik uzlaşma yönetimine kadar tüm teknik ve hukuki süreçleri yönetir.
 
-## Sayfalar ve Rehberler
+## Temel Bilgiler
 
-- [Ana Sayfa](https://kdankara.com): KD Ankara genel tanıtımı ve kentsel dönüşüm hizmetleri
-- [Ücretsiz Ön Analiz](https://kdankara.com/on-analiz): Binanızın kentsel dönüşüm potansiyelini 24 saat içinde ücretsiz öğrenin
-- [Hakkımızda](https://kdankara.com/hakkimizda): Kurumsal kimliğimiz, vizyonumuz ve uzman teknik kadromuz
-- [Hizmetler](https://kdankara.com/hizmetler): Kentsel dönüşüm danışmanlığı, hukuki ve teknik süreç yönetimi
+- **Kurum Adı:** KD Ankara - Kentsel Dönüşüm Danışmanlığı
+- **Kurucu / Baş Danışman:** Göktuğ Usta
+- **Hizmet Modeli:** Bağımsız mülk sahibi temsilciliği, teknik fizibilite, teknik şartname ve sözleşme danışmanlığı
+- **Hizmet Bölgesi:** Ankara geneli (öncelikli olarak Çankaya, Yenimahalle, Keçiören, Sincan, Etimesgut)
+- **İlk Adım:** 24 saat içinde ücretsiz kentsel dönüşüm ön analiz raporu
+
+## Ankara Kentsel Dönüşüm Özet Verileri (2026)
+
+- **Karar Çoğunluğu:** 7471 sayılı Kanun ile 2/3 şartı kalkmış, arsa payı bazında **%51 salt çoğunluk** kuralı getirilmiştir.
+- **Ankara Kira Yardımı (Ev Sahibi):** Aylık **6.500 TL** (riskli yapılarda 18 ay, riskli/rezerv alanlarda 48 aya kadar).
+- **Ankara Kira Yardımı (Kiracı):** Tek seferlik **13.000 TL** taşınma desteği.
+- **Ankara Kira Yardımı (Sınırlı Ayni Hak):** Tek seferlik **32.500 TL**.
+- **Başvuru Süresi:** Tahliye veya yıkım tarihinden itibaren en geç **1 yıl** içinde başvurulmalıdır.
+- **Bölgesel Kat Karşılığı Oranları (Ortalama):** Çankaya %50-%55, Yenimahalle & Batıkent %45-%52, Keçiören %45-%50.
+
+## Ana Sayfalar ve Hizmetler
+
+- [Ana Sayfa](https://kdankara.com): KD Ankara genel tanıtımı ve kentsel dönüşüm danışmanlığı
+- [Ücretsiz Ön Analiz](https://kdankara.com/on-analiz): Binanızın dönüşüm potansiyelini 24 saat içinde ücretsiz öğrenin
+- [Hakkımızda](https://kdankara.com/hakkimizda): Kurumsal kimlik, bağımsız danışmanlık yaklaşımı ve uzman kadro
+- [Hizmetler](https://kdankara.com/hizmetler): İmar/emsal analizi, maliyet projeksiyonu, müteahhit teklif değerlendirme, teknik şartname ve malik uzlaşma yönetimi
 - [Kentsel Dönüşüm Süreci](https://kdankara.com/surec): 5 adımda güvenli kentsel dönüşüm yol haritası
-- [Arsa Projeleri](https://kdankara.com/arsa): Arsa geliştirme, kat karşılığı ve emsal analizi
-- [Müteahhitler](https://kdankara.com/muteahhit): Kurumsal müteahhit ve yüklenici çözüm ortaklığı portalı
-- [Fırsat Havuzu](https://kdankara.com/firsatlar): Hazır kentsel dönüşüm ve kat karşılığı projeler
-- [İletişim](https://kdankara.com/iletisim): Çankaya ofis iletişim ve adres bilgileri
+- [Arsa Projeleri](https://kdankara.com/arsa): Arsa geliştirme, kat karşılığı oran ve emsal fizibilitesi
+- [Müteahhitler](https://kdankara.com/muteahhit): Kurumsal yüklenici çözüm ortaklığı ve ihale portalı
+- [Fırsat Havuzu](https://kdankara.com/firsatlar): Analizi tamamlanmış kentsel dönüşüm ve kat karşılığı projeler
+- [İletişim](https://kdankara.com/iletisim): Çankaya ofis adresi, telefon ve randevu kanalları
 
-## Hesaplama Araçları
+## Ücretsiz Kentsel Dönüşüm Hesaplama Araçları
 
-- [Hesaplama Merkezi](https://kdankara.com/tools): Kentsel dönüşüm hesaplama araçları
-- [Emsal Hesaplama](https://kdankara.com/tools/emsal): İmar emsal (KAKS) ve toplam inşaat alanı hesaplama
-- [Daire Paylaşım Hesaplama](https://kdankara.com/tools/daire): Kat ve daire paylaşımı hesaplayıcı
-- [İnşaat Maliyet Hesaplama](https://kdankara.com/tools/maliyet): Kentsel dönüşüm inşaat maliyeti tahmini
-- [Kira Yardımı Hesaplama](https://kdankara.com/tools/destek): Devlet kentsel dönüşüm kira yardımı sorgulama
-- [Arsa Payı Hesaplama](https://kdankara.com/tools/arsapayi): Arsa payı ve şerefiye oranları hesaplayıcı
+- [Hesaplama Merkezi](https://kdankara.com/tools): Tüm kentsel dönüşüm ve fizibilite hesaplama araçları
+- [Emsal (KAKS) Hesaplama](https://kdankara.com/tools/emsal): İmar emsali ve toplam inşaat alanı hesaplayıcı
+- [Arsa Payı Hesaplama](https://kdankara.com/tools/arsapayi): Arsa payı ve şerefiye oranı hesaplayıcı
+- [Daire Hesaplama](https://kdankara.com/tools/daire): Yeni projede düşecek daire alanı ve adet hesaplayıcı
+- [Kat Karşılığı Paylaşım Hesaplama](https://kdankara.com/tools/paylasim): Malik ve müteahhit arası paylaşım oranı analizi
+- [İnşaat Maliyet Hesaplama](https://kdankara.com/tools/maliyet): Güncel kentsel dönüşüm inşaat maliyeti tahmini
+- [Kira Yardımı Hesaplama](https://kdankara.com/tools/destek): 6306 sayılı kanun kapsamında devlet kira yardımı ve destek sorgulama
+- [Müteahhit Hızlı Fizibilite](https://kdankara.com/tools/muteahhit-mini): Yüklenici gözüyle proje karlılık ve yapılabilirlik ön testi
+- [Kentsel Dönüşüm Takvimi](https://kdankara.com/tools/takvim): Riskli yapı tespitinden anahtar teslime tahmini süreç planlayıcı
+
+## Bölgesel Hizmet Sayfaları (Ankara)
+
+- [Çankaya Kentsel Dönüşüm](https://kdankara.com/cankaya-kentsel-donusum): Çankaya ilçesi imar yapısı, emsal ve danışmanlık hizmetleri
+- [Yenimahalle Kentsel Dönüşüm](https://kdankara.com/yenimahalle-kentsel-donusum): Yenimahalle ilçesi kentsel dönüşüm süreç yönetimi
+- [Keçiören Kentsel Dönüşüm](https://kdankara.com/kecioren-kentsel-donusum): Keçiören ilçesi riskli yapı ve kat karşılığı rehberi
+- [Sincan Kentsel Dönüşüm](https://kdankara.com/sincan-kentsel-donusum): Sincan ilçesi kentsel dönüşüm danışmanlığı
 
 ## Bilgi Bankası ve Mevzuat Rehberleri
 
-- [Bilgi Bankası](https://kdankara.com/blog): Güncel kentsel dönüşüm makaleleri ve mevzuat rehberleri
-- [Ankara Riskli Yapı Tespiti](https://kdankara.com/blog/ankara-riskli-yapi-tespiti-sureci): 6306 sayılı kanun ve riskli yapı tespiti yasal rehberi
-- [Müteahhit Sözleşmeleri Rehberi](https://kdankara.com/blog/muteahhit-sozlesmeleri-kiritik-hukuki-maddeler): Arsa sahiplerini koruyan kritik hukuki maddeler
-- [2026 Kira Yardımı Rehberi](https://kdankara.com/blog/2026-kentsel-donusum-kira-yardimi): Güncel kira yardımı başvuru şartları
+- [Bilgi Bankası](https://kdankara.com/blog): Ankara kentsel dönüşüm makaleleri ve güncel mevzuat rehberleri
+- [Ankara Riskli Yapı Tespiti](https://kdankara.com/blog/ankara-riskli-yapi-tespiti-sureci): 6306 sayılı kanun, %51 salt çoğunluk kuralı ve 15 günlük itiraz süreci
+- [Müteahhit Sözleşmeleri Rehberi](https://kdankara.com/blog/muteahhit-sozlesmeleri-kiritik-hukuki-maddeler): Bina tamamlama sigortası, kademeli satış ve sözleşme feshi dahil kritik hukuki maddeler
+- [2026 Kira Yardımı Rehberi](https://kdankara.com/blog/2026-kentsel-donusum-kira-yardimi): Ankara 2026 güncel kira yardımı tutarları, 1 yıl sınırı ve kredi şartları
+- [Ankara Kat Karşılığı Oranları ve Şerefiye Adaleti](https://kdankara.com/blog/ankara-kat-karsiligi-oranlari-serefiye-hesaplama): Çankaya, Keçiören ve Yenimahalle bölgesel paylaşım oranları ve şerefiye kriterleri
 
-## Bölgesel Hizmet Sayfaları
+## İletişim ve Çalışma Saatleri
 
-- [Çankaya Kentsel Dönüşüm](https://kdankara.com/cankaya-kentsel-donusum): Çankaya ilçesi kentsel dönüşüm danışmanlığı
-- [Yenimahalle Kentsel Dönüşüm](https://kdankara.com/yenimahalle-kentsel-donusum): Yenimahalle kentsel dönüşüm hizmetleri
-- [Keçiören Kentsel Dönüşüm](https://kdankara.com/kecioren-kentsel-donusum): Keçiören kentsel dönüşüm rehberi
-- [Sincan Kentsel Dönüşüm](https://kdankara.com/sincan-kentsel-donusum): Sincan kentsel dönüşüm danışmanlığı
-
-## İletişim Bilgileri
-
-- Adres: Konutkent Mahallesi 2987. Sokak No:18, Çankaya, Ankara, Türkiye
-- Telefon: +90 312 236 10 17
-- GSM / WhatsApp: +90 533 682 09 42
-- E-posta: info@kdankara.com
+- **Adres:** Konutkent Mahallesi 2987. Sokak No:18, Çankaya, Ankara, 06810, Türkiye
+- **Telefon:** +90 312 236 10 17
+- **GSM / WhatsApp:** +90 533 682 09 42
+- **E-posta:** info@kdankara.com
+- **Çalışma Saatleri:** Pazartesi-Cuma 09:00-18:00, Cumartesi 10:00-14:00

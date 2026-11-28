@@ -14,7 +14,7 @@ const fadeIn = {
 export default function KVKK() {
     useSEO(
         'KVKK Aydınlatma Metni | KD Ankara Kentsel Dönüşüm',
-        'KD Ankara Kentsel Dönüşüm Strateji Merkezi KVKK Aydınlatma Metni. Kişisel verilerinizin işlenmesi ve korunması hakkında detaylı bilgi.'
+        'KD Ankara - Kentsel Dönüşüm Danışmanlığı KVKK Aydınlatma Metni. Kişisel verilerinizin işlenmesi ve korunması hakkında detaylı bilgi.'
     );
 
     return (
@@ -34,7 +34,7 @@ export default function KVKK() {
             <div className="container mx-auto px-4 -mt-8">
                 <div className="bg-white rounded-3xl shadow-sm border border-gray-100 p-8 md:p-12 max-w-4xl mx-auto prose prose-slate prose-lg">
                     <p>
-                        <strong>KD Ankara Strateji Merkezi</strong> olarak, 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) uyarınca, veri sorumlusu sıfatıyla, kişisel verilerinizin aşağıda açıklanan amaçlar kapsamında işlenebileceğini ve korunacağını bildiririz.
+                        <strong>KD Ankara</strong> olarak, 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) uyarınca, veri sorumlusu sıfatıyla, kişisel verilerinizin aşağıda açıklanan amaçlar kapsamında işlenebileceğini ve korunacağını bildiririz.
                     </p>
 
                     <h2>1. Kişisel Verilerin İşlenme Amacı</h2>

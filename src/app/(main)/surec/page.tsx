@@ -145,7 +145,7 @@ export default function Process() {
                     <div className="prose prose-lg prose-slate max-w-none text-gray-700">
                         <h2 className="text-3xl font-bold text-primary-900 mb-6 text-center">Kentsel Dönüşüm Bir Bina Değil, Bir Hak Arama Sürecidir</h2>
                         <p>
-                            Ankara'nın <strong>Çankaya, Yenimahalle, Bahçelievler</strong> gibi eski yerleşim birimlerinde kentsel dönüşüm, artık bir tercih değil güvenlik zorunluluğudur. 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun, mülk sahiplerine geniş haklar tanırken, aynı zamanda dikkat edilmesi gereken hukuki süreleri de beraberinde getirir. <strong>KD Ankara Strateji Merkezi</strong> olarak biz, bu süreci "kaos" olmaktan çıkarıp, veriye dayalı bir "yol haritasına" dönüştürüyoruz.
+                            Ankara'nın <strong>Çankaya, Yenimahalle, Bahçelievler</strong> gibi eski yerleşim birimlerinde kentsel dönüşüm, artık bir tercih değil güvenlik zorunluluğudur. 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun, mülk sahiplerine geniş haklar tanırken, aynı zamanda dikkat edilmesi gereken hukuki süreleri de beraberinde getirir. <strong>KD Ankara Kentsel Dönüşüm Danışmanlığı</strong> olarak biz, bu süreci "kaos" olmaktan çıkarıp, veriye dayalı bir "yol haritasına" dönüştürüyoruz.
                         </p>
                     </div>
                 </div>

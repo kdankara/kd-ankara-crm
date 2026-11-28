@@ -120,7 +120,7 @@ export default function Maliyet() {
             <div className="mb-12">
                 <h2 className="text-2xl font-bold text-gray-900 mb-4">2026 Kentsel Dönüşüm İnşaat Maliyeti Hesaplama</h2>
                 <p className="text-gray-600 leading-relaxed max-w-4xl">
-                    KD Ankara Kentsel Dönüşüm Strateji Merkezi olarak hazırladığımız bu araç sayesinde, binanızın güncel yeniden yapım maliyetlerini tahmini olarak hesaplayabilirsiniz. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nın 2026 yılı yapı yaklaşık birim maliyetleri ve güncel piyasa koşulları baz alınarak hazırlanan bu hesaplayıcı, mülk sahipleri ve müteahhitler için ön fizibilite yapma imkanı sunar. Kesin maliyet analizi, şerefiye hesabı ve profesyonel uzlaşma yönetimi için Ankara'daki uzman ekibimizden danışmanlık alabilirsiniz.
+                    KD Ankara Kentsel Dönüşüm Danışmanlığı olarak hazırladığımız bu araç sayesinde, binanızın güncel yeniden yapım maliyetlerini tahmini olarak hesaplayabilirsiniz. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nın 2026 yılı yapı yaklaşık birim maliyetleri ve güncel piyasa koşulları baz alınarak hazırlanan bu hesaplayıcı, mülk sahipleri ve müteahhitler için ön fizibilite yapma imkanı sunar. Kesin maliyet analizi, şerefiye hesabı ve profesyonel uzlaşma yönetimi için Ankara'daki uzman ekibimizden danışmanlık alabilirsiniz.
                 </p>
             </div>
 

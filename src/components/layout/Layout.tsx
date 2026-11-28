@@ -53,7 +53,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                             />
                             <div className="flex flex-col">
                                 <span className="text-lg xl:text-xl font-bold text-primary-900 leading-none">KD Ankara</span>
-                                <span className="text-[9px] xl:text-[10px] text-gray-500 font-medium tracking-wide">STRATEJİ MERKEZİ</span>
+                                <span className="text-[9px] xl:text-[10px] text-gray-500 font-medium tracking-wide">KENTSEL DÖNÜŞÜM DANIŞMANLIĞI</span>
                             </div>
                         </Link>
 

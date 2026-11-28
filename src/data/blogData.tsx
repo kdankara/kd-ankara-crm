@@ -73,7 +73,7 @@ export const BLOG_POSTS = [
           Ankara'da binanızın ekonomik ömrünü tamamladığını düşünüyor veya deprem güvenliği açısından endişe duyuyorsanız, kentsel dönüşüm süreci hayatınızın en önemli kararlarından biridir. Ancak bu yola çıkarken mülk sahiplerinin en büyük çekincesi, müteahhitlerle yapılacak sözleşmelerde hak kaybına uğramak ve inşaatın yarım kalması gibi risklerle karşılaşmaktır.
         </p>
         <p>
-          Bu rehberimizde, <strong>KD Ankara Strateji Merkezi'nin</strong> üst düzey danışmanlık perspektifiyle, arsa sahiplerinin haklarını koruyan en kritik hukuki maddeleri ve kanuni güvenceleri inceliyoruz. Özellikle Ankara'nın kalbi niteliğindeki bölgelerde bir Çankaya riskli yapı dönüşüm projesini yönetirken yasal dayanakları bilmek ve profesyonel bir <strong>Ankara kentsel dönüşüm danışmanlığı</strong> almak sizi telafisi imkansız zararlardan koruyacaktır.
+          Bu rehberimizde, <strong>KD Ankara Kentsel Dönüşüm Danışmanlığı'nın</strong> üst düzey danışmanlık perspektifiyle, arsa sahiplerinin haklarını koruyan en kritik hukuki maddeleri ve kanuni güvenceleri inceliyoruz. Özellikle Ankara'nın kalbi niteliğindeki bölgelerde bir Çankaya riskli yapı dönüşüm projesini yönetirken yasal dayanakları bilmek ve profesyonel bir <strong>Ankara kentsel dönüşüm danışmanlığı</strong> almak sizi telafisi imkansız zararlardan koruyacaktır.
         </p>
 
         <h3 className="text-2xl font-bold text-slate-900 mt-8 mb-4">Kat Karşılığı İnşaat Sözleşmesinin Hukuki Niteliği ve Şekil Şartı</h3>
@@ -115,7 +115,7 @@ export const BLOG_POSTS = [
             Kentsel dönüşüm süreci sadece bir inşaat projesi değil; İmar Hukuku, Borçlar Hukuku ve Kentsel Dönüşüm Hukuku'nun sentezinden oluşan son derece karmaşık bir yasal süreçtir. Sözleşme içeriğinde bırakılacak en ufak boşluklar, gelecekte telafisi mümkün olmayan mülkiyet kayıplarına ve ciddi finansal zararlara yol açabilir.
           </p>
           <p className="text-amber-900 text-base font-semibold">
-            Ankara genelinde, özellikle de Çankaya bölgesinde mülkünüzün değerini korumak ve süreci yasal güvenceler altında tamamlamak istiyorsanız tek başınıza hareket etmeyin. KD Ankara Strateji Merkezi olarak, uzman ekibimizle sürecin her adımında yanınızdayız. Güvenli bir model kurgulamak için hemen iletişime geçin.
+            Ankara genelinde, özellikle de Çankaya bölgesinde mülkünüzün değerini korumak ve süreci yasal güvenceler altında tamamlamak istiyorsanız tek başınıza hareket etmeyin. KD Ankara Kentsel Dönüşüm Danışmanlığı olarak, uzman ekibimizle sürecin her adımında yanınızdayız. Güvenli bir model kurgulamak için hemen iletişime geçin.
           </p>
         </div>
       </div>
@@ -139,7 +139,7 @@ export const BLOG_POSTS = [
           Türkiye’nin aktif deprem kuşağında yer alması, yaşlanan yapı stokunun güvenli hale getirilmesini hayati bir beka meselesi haline getirmektedir. Bu doğrultuda yürütülen kentsel dönüşüm süreci, sadece binaların yıkılıp yeniden yapılması değil; hak sahiplerine sunulan hukuki, idari ve finansal desteklerle yönetilen çok boyutlu bir operasyondur. Sürecin en kritik mali destek mekanizmalarını ise devlet tarafından sağlanan kira yardımları ve kentsel dönüşüm kredileri oluşturmaktadır.
         </p>
         <p>
-          Özellikle Ankara genelinde mülkünü dönüştürmek isteyen vatandaşlarımız için mevzuat şartlarını bilmek ve doğru adımları atmak büyük önem taşımaktadır. Bir <strong>Çankaya riskli yapı</strong> projesini yönetirken ya da genel olarak Ankara’da haklarınızı kaybetmeden bu desteklerden faydalanabilmek için yasal sınırları doğru analiz etmek gerekir. <strong>KD Ankara Strateji Merkezi</strong> olarak bu rehberimizde, en güncel mevzuat ve kanun hükümleri çerçevesinde kira yardımı ve kredi şartlarını tüm detaylarıyla mercek altına alıyoruz. Profesyonel bir <strong>Ankara kentsel dönüşüm danışmanlığı</strong> alarak bu süreci nasıl sıfır riskle tamamlayabileceğinizi keşfedin.
+          Özellikle Ankara genelinde mülkünü dönüştürmek isteyen vatandaşlarımız için mevzuat şartlarını bilmek ve doğru adımları atmak büyük önem taşımaktadır. Bir <strong>Çankaya riskli yapı</strong> projesini yönetirken ya da genel olarak Ankara’da haklarınızı kaybetmeden bu desteklerden faydalanabilmek için yasal sınırları doğru analiz etmek gerekir. <strong>KD Ankara Kentsel Dönüşüm Danışmanlığı</strong> olarak bu rehberimizde, en güncel mevzuat ve kanun hükümleri çerçevesinde kira yardımı ve kredi şartlarını tüm detaylarıyla mercek altına alıyoruz. Profesyonel bir <strong>Ankara kentsel dönüşüm danışmanlığı</strong> alarak bu süreci nasıl sıfır riskle tamamlayabileceğinizi keşfedin.
         </p>
 
         <h3 className="text-2xl font-bold text-slate-900 mt-8 mb-4">6306 Sayılı Kanun Kapsamında Kira Yardımı Şartları</h3>
@@ -199,7 +199,7 @@ export const BLOG_POSTS = [
             Kentsel dönüşüm, sadece teknik bir inşaat faaliyeti değil; imar haklarından tapu şerhlerine, salt çoğunluk (%50+1) kararlarından kira ve kredi sözleşmelerine kadar uzanan çok katmanlı bir hukuki süreçtir. Başvuru aşamasındaki en ufak bir usul hatası veya süre kaçırılması, kira yardımınızın iptal edilmesine veya kredi hakkınızın yanmasına neden olabilir.
           </p>
           <p className="text-amber-900 text-base font-semibold">
-            Ankara’da, özellikle Çankaya riskli yapı projelerinde mülkünüzün değerini ve haklarınızı korumak için süreci tek başınıza yönetmek zorunda değilsiniz. KD Ankara Strateji Merkezi olarak, kentsel dönüşüm alanında uzmanlaşmış ekibimizle yanınızdayız. Hak ettiğiniz devlet desteklerini eksiksiz almak için ücretsiz ön analiz hizmetimizden hemen faydalanın!
+            Ankara’da, özellikle Çankaya riskli yapı projelerinde mülkünüzün değerini ve haklarınızı korumak için süreci tek başınıza yönetmek zorunda değilsiniz. KD Ankara Kentsel Dönüşüm Danışmanlığı olarak, kentsel dönüşüm alanında uzmanlaşmış ekibimizle yanınızdayız. Hak ettiğiniz devlet desteklerini eksiksiz almak için ücretsiz ön analiz hizmetimizden hemen faydalanın!
           </p>
         </div>
       </div>
@@ -223,7 +223,7 @@ export const BLOG_POSTS = [
           Ankara kentsel dönüşüm pazarında kat maliklerinin en sık karşı karşıya kaldığı ihtilaf, müteahhitler ile yapılan kat karşılığı paylaşım oranları ve daire dağılımındaki şerefiye dengesizliğidir.
         </p>
         <p>
-          Gerek Çankaya'nın yüksek değerli arsalarında gerekse Keçiören ve Yenimahalle'nin yoğun konut dokusunda, doğru analiz edilmeyen paylaşım oranları mülk sahiplerine ciddi mali kayıplar yaşatmaktadır. <strong>KD Ankara Strateji Merkezi</strong> olarak, bölgesel emsal oranlarını ve bilimsel şerefiye kriterlerini mercek altına alıyoruz.
+          Gerek Çankaya'nın yüksek değerli arsalarında gerekse Keçiören ve Yenimahalle'nin yoğun konut dokusunda, doğru analiz edilmeyen paylaşım oranları mülk sahiplerine ciddi mali kayıplar yaşatmaktadır. <strong>KD Ankara Kentsel Dönüşüm Danışmanlığı</strong> olarak, bölgesel emsal oranlarını ve bilimsel şerefiye kriterlerini mercek altına alıyoruz.
         </p>
 
         <h3 className="text-2xl font-bold text-slate-900 mt-8 mb-4">1. Bölgesel Ankara Kat Karşılığı Paylaşım Oranları</h3>

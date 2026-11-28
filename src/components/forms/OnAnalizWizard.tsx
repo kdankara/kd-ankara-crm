@@ -123,7 +123,7 @@ export default function OnAnalizWizard() {
         "name": "Ankara Kentsel Dönüşüm Ücretsiz Ön Analiz Hizmeti",
         "provider": {
             "@type": "HomeAndConstructionBusiness",
-            "name": "KD Ankara Strateji Merkezi",
+            "name": "KD Ankara - Kentsel Dönüşüm Danışmanlığı",
             "url": "https://kdankara.com"
         },
         "areaServed": {

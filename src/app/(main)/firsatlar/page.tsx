@@ -92,7 +92,7 @@ export default function LeadPool() {
                             <div className="grid lg:grid-cols-2 gap-12 text-lg">
                                 <div className="space-y-4">
                                     <p>
-                                        Kentsel dönüşümde bir müteahhit için en büyük risk, <strong>anlaşma sürecinin belirsizliğidir.</strong> KD Ankara Fırsat Havuzu, bu belirsizliği ortadan kaldırır. Listelenen projeler, Strateji Merkezimiz tarafından 360 derece analiz edilmiş; mülk sahiplerinin %90+ oranında "Evet" dediği projelerdir.
+                                        Kentsel dönüşümde bir müteahhit için en büyük risk, <strong>anlaşma sürecinin belirsizliğidir.</strong> KD Ankara Fırsat Havuzu, bu belirsizliği ortadan kaldırır. Listelenen projeler, KD Ankara ekibi tarafından 360 derece analiz edilmiş; mülk sahiplerinin %90+ oranında "Evet" dediği projelerdir.
                                     </p>
                                     <p>
                                         <strong>Çankaya, Yenimahalle, Etimesgut</strong> gibi ilçelerde, imar durumu (emsal/kat adedi) netleşmemiş hiçbir projeyi bu havuza dahil etmiyoruz. Siz sadece teklifinizi verir ve işe başlarsınız; kapı kapı gezip imza toplamakla vakit kaybetmezsiniz.

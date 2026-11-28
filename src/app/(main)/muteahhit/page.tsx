@@ -61,7 +61,7 @@ export default function Contractors() {
                             <h2 className="text-3xl font-bold text-primary-900 mb-8">Neden KD Ankara Çözüm Ortağı Olmalısınız?</h2>
                             <div className="space-y-6 text-gray-700 leading-relaxed text-lg">
                                 <p>
-                                    Müteahhitlik sektörü için kentsel dönüşümdeki en büyük maliyet ve zaman kaybı; bitmek bilmeyen uzlaşma görüşmeleri ve hukuki pürüzlerdir. <strong>KD Ankara Strateji Merkezi</strong>, bu yükü sizin üzerinizden alır. Biz bir emlakçı değil; teknik, hukuki ve finansal analizleri yapan bir <strong>proje yönetim ofisiyiz.</strong>
+                                    Müteahhitlik sektörü için kentsel dönüşümdeki en büyük maliyet ve zaman kaybı; bitmek bilmeyen uzlaşma görüşmeleri ve hukuki pürüzlerdir. <strong>KD Ankara</strong>, bu yükü sizin üzerinizden alır. Biz bir emlakçı değil; teknik, hukuki ve finansal analizleri yapan bir <strong>proje yönetim ofisiyiz.</strong>
                                 </p>
                                 <p>
                                     Havuzumuzdaki projeler; imar durumu netleşmiş, şerefiye tabloları hazırlanmış ve maliklerin büyük çoğunluğunun imzaya hazır olduğu "olgunlaşmış" dosyalardır. Bu sayede firmanız, şantiye planlamasına ve inşaat kalitesine odaklanırken, bürokratik engellerle vakit kaybetmez.

@@ -226,7 +226,7 @@ export default function Services() {
                         <h2 className="text-3xl font-bold text-primary-950 mb-8">Neden Sadece Danışmanlık Almalısınız?</h2>
                         <div className="max-w-3xl mx-auto space-y-6 text-gray-700 text-lg">
                             <p>
-                                Müteahhit firmalar, kâr odaklı ticari kuruluşlardır. Biz ise <strong>bağımsız bir strateji merkezimiz.</strong> KD Ankara olarak herhangi bir inşaat şirketine bağlı değiliz. Bizim başarımız, sizin en güvenli ve en kazançlı sözleşmeyi imzalamanızla ölçülür. Müteahhitle görüşmeden önce bizden alacağınız bir <strong>"Detaylı Dönüşüm Raporu"</strong>, masadaki pazarlık gücünüzü 10 kat artıracaktır.
+                                Müteahhit firmalar, kâr odaklı ticari kuruluşlardır. Biz ise <strong>bağımsız bir kentsel dönüşüm danışmanlık merkeziyiz.</strong> KD Ankara olarak herhangi bir inşaat şirketine bağlı değiliz. Bizim başarımız, sizin en güvenli ve en kazançlı sözleşmeyi imzalamanızla ölçülür. Müteahhitle görüşmeden önce bizden alacağınız bir <strong>"Detaylı Dönüşüm Raporu"</strong>, masadaki pazarlık gücünüzü 10 kat artıracaktır.
                             </p>
                         </div>
                     </div>

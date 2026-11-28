@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import {
     Building2,
     ArrowRight,
@@ -23,9 +24,81 @@ import TrackedPhoneLink from "@/components/TrackedPhoneLink";
 const FAQSection = dynamic(() => import("@/components/FAQSection"));
 const CaseStudies = dynamic(() => import("@/components/CaseStudies"));
 
+const SITE_URL = "https://kdankara.com";
+
+export const metadata: Metadata = {
+    alternates: {
+        canonical: SITE_URL,
+    },
+};
+
+const homePageSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "WebPage",
+            "@id": `${SITE_URL}/#webpage`,
+            url: SITE_URL,
+            name: "Ankara Kentsel Dönüşüm Danışmanlığı & Emsal Hesaplama | KD Ankara",
+            description:
+                "Ankara kentsel dönüşüm danışmanlığı, imar ve emsal analizi, arsa payı değerlendirmesi, müteahhit teklif karşılaştırması ve bağımsız süreç yönetimi.",
+            isPartOf: { "@id": `${SITE_URL}/#website` },
+            about: { "@id": `${SITE_URL}/#business` },
+            inLanguage: "tr-TR",
+        },
+        {
+            "@type": "HowTo",
+            "@id": `${SITE_URL}/#howto`,
+            name: "Ankara'da 5 Adımda Güvenli Kentsel Dönüşüm Yol Haritası",
+            description:
+                "Mülk sahiplerinin hak kaybı yaşamadan binalarını yenileyebilmesi için takip edilmesi gereken 5 temel kentsel dönüşüm adımı.",
+            inLanguage: "tr-TR",
+            step: [
+                {
+                    "@type": "HowToStep",
+                    position: 1,
+                    name: "Mevcut Durum Analizi ve Risk Tespiti",
+                    text: "Binanın mevcut imar durumu, arsa payı, yapı yaşı ve riskli yapı koşulları bölgesel verilerle birlikte analiz edilir.",
+                },
+                {
+                    "@type": "HowToStep",
+                    position: 2,
+                    name: "Stratejik Planlama ve Uygun Modelin Belirlenmesi",
+                    text: "Binanın bulunduğu ilçe, emsal potansiyeli ve malik beklentileri doğrultusunda kat karşılığı veya yapım modeli belirlenir.",
+                },
+                {
+                    "@type": "HowToStep",
+                    position: 3,
+                    name: "Teknik Şartname ve Müteahhit Seçimi",
+                    text: "Müteahhit tekliflerinin sağlıklı kıyaslanabilmesi için teknik şartname hazırlanır; mali yeterlilik ve teminat kriterlerine göre seçim yapılır.",
+                },
+                {
+                    "@type": "HowToStep",
+                    position: 4,
+                    name: "Hukuki Sözleşme ve Süreç Güvencesi",
+                    text: "Noterde düzenleme şeklinde arsa payı karşılığı inşaat sözleşmesi hazırlanır; bina tamamlama sigortası, kademeli satış ve fesih maddeleri güvenceye alınır.",
+                },
+                {
+                    "@type": "HowToStep",
+                    position: 5,
+                    name: "Yapım Denetimi ve Anahtar Teslim Takibi",
+                    text: "Ruhsat, inşaat kalitesi, iş programı ve teknik şartname uygunluğu anahtar teslime kadar denetlenir.",
+                },
+            ],
+        },
+    ],
+};
+
 export default function Home() {
     return (
         <div className="flex flex-col min-h-screen">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{
+                    __html: JSON.stringify(homePageSchema),
+                }}
+            />
+
             {/* =====================================================
                 HERO
             ====================================================== */}
@@ -175,12 +248,12 @@ export default function Home() {
                             KD Ankara olarak,{" "}
                             <Link href="/yenimahalle-kentsel-donusum" className="text-primary-800 font-semibold underline decoration-accent/40 hover:text-accent">
                                 Yenimahalle
-                            </Link
-                            >'den{" "}
+                            </Link>
+                            'den{" "}
                             <Link href="/cankaya-kentsel-donusum" className="text-primary-800 font-semibold underline decoration-accent/40 hover:text-accent">
                                 Çankaya
-                            </Link
-                            >'ya Ankara genelinde kentsel dönüşüm sürecini teknik, hukuki ve stratejik açıdan değerlendirerek daha kontrollü ilerlemenize yardımcı oluyoruz.
+                            </Link>
+                            'ya Ankara genelinde kentsel dönüşüm sürecini teknik, hukuki ve stratejik açıdan değerlendirerek daha kontrollü ilerlemenize yardımcı oluyoruz.
                         </p>
                     </Reveal>
 
@@ -286,7 +359,8 @@ export default function Home() {
                             <p className="text-gray-600 leading-relaxed">
                                 <Link href="/cankaya-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 hover:text-accent">Çankaya</Link>,{" "}
                                 <Link href="/yenimahalle-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 hover:text-accent">Yenimahalle</Link>,{" "}
-                                <Link href="/kecioren-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 hover:text-accent">Keçiören</Link> gibi ilçelerdeki imar yapısını ve bölgesel farklılıkları dikkate alarak değerlendirme yapıyoruz.
+                                <Link href="/kecioren-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 hover:text-accent">Keçiören</Link> ve{" "}
+                                <Link href="/sincan-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 hover:text-accent">Sincan</Link> gibi ilçelerdeki imar yapısını ve bölgesel farklılıkları dikkate alarak değerlendirme yapıyoruz.
                             </p>
                         </Reveal>
                     </div>
@@ -401,7 +475,7 @@ export default function Home() {
             </section>
 
             {/* =====================================================
-                ANKARA CONTEXT (SEMANTIC SEO LINKS ADDED)
+                ANKARA CONTEXT + CITABLE 2026 DATA TABLE (GEO)
             ====================================================== */}
             <section className="py-24 bg-white border-t border-gray-100">
                 <div className="container mx-auto px-4">
@@ -412,7 +486,7 @@ export default function Home() {
                             </h2>
 
                             <p>
-                                Ankara kentsel dönüşüm süreci, değişen imar koşulları ve artan yapı güvenliği ihtiyacıyla birlikte daha teknik bir değerlendirme gerektirir.{" "}
+                                Ankara kentsel dönüşüm süreci, 6306 sayılı Kanun kapsamındaki güncel yasal kurallar, ilçe bazlı imar emsalleri ve şerefiye dengesi gözetilerek veriye dayalı şekilde yönetilmelidir.{" "}
                                 <Link href="/cankaya-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors">
                                     Çankaya kentsel dönüşüm
                                 </Link>{" "}
@@ -420,19 +494,65 @@ export default function Home() {
                                 <Link href="/yenimahalle-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors">
                                     Yenimahalle kentsel dönüşüm
                                 </Link>{" "}
-                                bölgelerine kadar farklı imar ve emsal modelleri gündeme gelebilir. KD Ankara olarak, mülk sahiplerinin karar sürecini veriye dayalı hale getirmeyi amaçlıyoruz.
+                                ve{" "}
+                                <Link href="/sincan-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors">
+                                    Sincan kentsel dönüşüm
+                                </Link>{" "}
+                                bölgelerine kadar her parselde farklı imar ve paylaşım modelleri ortaya çıkar. KD Ankara, inşaat veya müteahhitlik yapmayan; yalnızca mülk sahiplerinin menfaatini koruyan bağımsız bir danışmanlık merkezidir.
                             </p>
+
+                            {/* GEO: Yapay zeka motorlarının doğrudan alıntılayabileceği 2026 Ankara özet veri tablosu */}
+                            <div className="not-prose my-10 overflow-hidden rounded-2xl border border-gray-200 bg-gray-50/70">
+                                <div className="bg-primary-900 px-6 py-4 text-white">
+                                    <h3 className="text-lg font-bold">
+                                        Ankara Kentsel Dönüşüm 2026 Temel Verileri (Özet)
+                                    </h3>
+                                    <p className="text-xs text-primary-200 mt-1">
+                                        6306 sayılı Kanun, 7471 sayılı düzenleme ve Ankara güncel piyasa göstergeleri
+                                    </p>
+                                </div>
+                                <div className="overflow-x-auto">
+                                    <table className="w-full text-left text-sm text-gray-700">
+                                        <tbody className="divide-y divide-gray-200">
+                                            <tr className="bg-white">
+                                                <th className="px-6 py-4 font-semibold text-gray-900 w-1/3">Karar Çoğunluğu</th>
+                                                <td className="px-6 py-4">Arsa payı bazında <strong>%51 salt çoğunluk</strong> (7471 sayılı Kanun ile 2/3 şartı kaldırıldı).</td>
+                                            </tr>
+                                            <tr>
+                                                <th className="px-6 py-4 font-semibold text-gray-900">Riskli Yapı Başvurusu</th>
+                                                <td className="px-6 py-4">Tek bir kat malikinin başvurusu yeterlidir; tebligat sonrası <strong>15 gün</strong> itiraz hakkı ve kesinleşme sonrası <strong>60+30 gün</strong> tahliye süresi bulunur.</td>
+                                            </tr>
+                                            <tr className="bg-white">
+                                                <th className="px-6 py-4 font-semibold text-gray-900">Ankara Kira Yardımı (2026)</th>
+                                                <td className="px-6 py-4">Ev sahiplerine aylık <strong>6.500 TL</strong> (riskli yapılarda 18 ay, riskli/rezerv alanlarda 48 aya kadar), kiracılara tek seferlik <strong>13.000 TL</strong>, sınırlı ayni hak sahiplerine <strong>32.500 TL</strong>.</td>
+                                            </tr>
+                                            <tr>
+                                                <th className="px-6 py-4 font-semibold text-gray-900">Destek Başvuru Süresi</th>
+                                                <td className="px-6 py-4">Tahliye veya yıkım tarihinden itibaren en geç <strong>1 yıl</strong> içinde başvurulmalıdır.</td>
+                                            </tr>
+                                            <tr className="bg-white">
+                                                <th className="px-6 py-4 font-semibold text-gray-900">Ortalama Kat Karşılığı Oranları</th>
+                                                <td className="px-6 py-4">Çankaya <strong>%50 – %55</strong>, Yenimahalle & Batıkent <strong>%45 – %52</strong>, Keçiören <strong>%45 – %50</strong> bandındadır (parsele ve emsale göre değişir).</td>
+                                            </tr>
+                                            <tr>
+                                                <th className="px-6 py-4 font-semibold text-gray-900">Sözleşme Geçerlilik Şartı</th>
+                                                <td className="px-6 py-4">Kat karşılığı inşaat sözleşmeleri mutlaka <strong>noterde düzenleme şeklinde</strong> yapılmalı, ruhsat öncesi <strong>Bina Tamamlama Sigortası</strong> veya yasal teminat sağlanmalıdır.</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
 
                             <h3 className="text-2xl font-bold text-primary-800 mt-10 mb-4">
                                 Mahalle Bazlı Uzmanlık: Çankaya'dan Keçiören'e
                             </h3>
 
                             <p>
-                                Binanızın değeri yalnızca mevcut yapı özellikleriyle değil, bulunduğu bölgenin imar yapısı ve dönüşüm potansiyeliyle de ilişkilidir. Ayrancı gibi merkezi bölgelerde farklı proje yaklaşımları öne çıkabilirken, Batıkent veya{" "}
+                                Binanızın değeri yalnızca mevcut yapı özellikleriyle değil, bulunduğu bölgenin imar yapısı ve dönüşüm potansiyeliyle de ilişkilidir. Ayrancı, Bahçelievler ve Gaziosmanpaşa gibi merkezi bölgelerde parsel bazlı yüksek değerleme öne çıkarken, Batıkent veya{" "}
                                 <Link href="/kecioren-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors">
                                     Keçiören kentsel dönüşüm
                                 </Link>{" "}
-                                alanlarında ada bazlı değerlendirmeler gündeme gelebilir. Bu nedenle her mülkü kendi konumu ve mevcut verileri üzerinden değerlendirmek gerekir.
+                                alanlarında ada bazlı değerlendirmeler gündeme gelir. Bu nedenle her mülkü kendi konumu ve mevcut imar verileri üzerinden analiz etmek gerekir.
                             </p>
 
                             <div className="bg-primary-50 p-10 rounded-[3rem] my-12 border-l-8 border-accent">
@@ -445,7 +565,7 @@ export default function Home() {
                                     <Link href="/tools/emsal" className="text-primary-900 font-bold underline hover:text-accent">
                                         imar ve emsal analizi
                                     </Link>
-                           Z         ,{" "}
+                                    ,{" "}
                                     <Link href="/tools/maliyet" className="text-primary-900 font-bold underline hover:text-accent">
                                         maliyet projeksiyonu
                                     </Link>
@@ -466,7 +586,7 @@ export default function Home() {
                             </h3>
 
                             <p>
-                                Dönüşüm yalnızca yapının yenilenmesi değil, aynı zamanda yaşam kalitesi ve mülkün gelecekteki kullanım değerinin geliştirilmesi açısından da ele alınabilir. Modern yapı standartları, enerji verimliliği ve çağdaş mimari yaklaşım birlikte değerlendirildiğinde daha nitelikli yaşam alanları oluşturulabilir.
+                                Dönüşüm yalnızca yapının yenilenmesi değil, aynı zamanda yaşam kalitesi ve mülkün gelecekteki kullanım değerinin geliştirilmesi açısından da ele alınır. Modern yapı standartları, enerji verimliliği ve çağdaş mimari yaklaşım birlikte değerlendirildiğinde daha nitelikli yaşam alanları oluşturulur.
                             </p>
                         </div>
                     </div>

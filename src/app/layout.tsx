@@ -16,7 +16,6 @@ const SITE_NAME = "KD Ankara";
 
 const BUSINESS_ID = `${SITE_URL}/#business`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
-const WEBPAGE_ID = `${SITE_URL}/#webpage`;
 const PERSON_ID = `${SITE_URL}/#goktug-usta`;
 
 export const metadata: Metadata = {
@@ -32,7 +31,7 @@ export const metadata: Metadata = {
 
     applicationName: SITE_NAME,
 
-    authors: [{ name: "KD Ankara" }],
+    authors: [{ name: "Göktuğ Usta", url: `${SITE_URL}/hakkimizda` }],
 
     keywords: [
         "ankara kentsel dönüşüm danışmanlığı",
@@ -46,10 +45,6 @@ export const metadata: Metadata = {
         "riskli yapı",
         "imar analizi",
     ],
-
-    alternates: {
-        canonical: SITE_URL,
-    },
 
     verification: {
         google: "WAo-ceGZkKpht-bq4xf3cGPbM6ig4QlfbqzgtlI38jo",
@@ -98,166 +93,172 @@ export const metadata: Metadata = {
     },
 };
 
-/* ===== SCHEMA.ORG: Person (Founder E-E-A-T) ===== */
-const personSchema = {
+/* ===== SCHEMA.ORG: Birleşik @graph (Entity & E-E-A-T) ===== */
+const globalSchema = {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": PERSON_ID,
-    name: "Göktuğ Usta",
-    jobTitle: "Kentsel Dönüşüm Stratejisti & Danışman",
-    worksFor: {
-        "@id": BUSINESS_ID,
-    },
-    sameAs: [
-        "https://www.linkedin.com/in/g%C3%B6ktu%C4%9F-usta-2007993a8/",
-    ],
-};
-
-/* ===== SCHEMA.ORG: WebPage ===== */
-const webpageSchema = {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "@id": WEBPAGE_ID,
-    url: SITE_URL,
-    name: "Ankara Kentsel Dönüşüm Danışmanlığı & Riskli Yapı Tespiti | KD Ankara",
-    description:
-        "Ankara'da kentsel dönüşüm danışmanlığı, riskli yapı değerlendirmesi, imar ve emsal analizi, maliyet analizi, müteahhit teklif değerlendirme ve teknik süreç danışmanlığı.",
-    isPartOf: {
-        "@id": WEBSITE_ID,
-    },
-    about: {
-        "@id": BUSINESS_ID,
-    },
-    inLanguage: "tr-TR",
-};
-
-/* ===== SCHEMA.ORG: Professional & Consulting Service ===== */
-const organizationSchema = {
-    "@context": "https://schema.org",
-    "@type": ["Organization", "ProfessionalService", "LocalBusiness"],
-    "@id": BUSINESS_ID,
-    name: "KD Ankara Strateji Merkezi",
-    url: SITE_URL,
-    logo: {
-        "@type": "ImageObject",
-        "@id": `${SITE_URL}/#logo`,
-        url: `${SITE_URL}/assets/logo.png`,
-        width: 512,
-        height: 512,
-    },
-    image: [`${SITE_URL}/assets/logo.png`],
-    description:
-        "Ankara'da kentsel dönüşüm danışmanlığı, riskli yapı değerlendirmesi, imar ve emsal analizi, maliyet analizi, müteahhit teklif değerlendirme, malik uzlaşma yönetimi ve teknik süreç danışmanlığı.",
-    telephone: ["+90 533 682 09 42", "+90 312 236 10 17"],
-    email: "info@kdankara.com",
-    priceRange: "₺₺",
-    founder: {
-        "@id": PERSON_ID,
-    },
-    address: {
-        "@type": "PostalAddress",
-        streetAddress: "Konutkent Mahallesi 2987. Sokak No:18",
-        addressLocality: "Çankaya",
-        addressRegion: "Ankara",
-        postalCode: "06810",
-        addressCountry: "TR",
-    },
-    geo: {
-        "@type": "GeoCoordinates",
-        latitude: "39.87619840902843",
-        longitude: "32.66279052508028",
-    },
-    openingHours: ["Mo-Fr 09:00-18:00", "Sa 10:00-14:00"],
-    areaServed: [
+    "@graph": [
         {
-            "@type": "City",
-            name: "Ankara",
-            sameAs: "https://www.wikidata.org/wiki/Q3640",
+            "@type": "Person",
+            "@id": PERSON_ID,
+            name: "Göktuğ Usta",
+            jobTitle: "Kurucu & Kentsel Dönüşüm Danışmanı",
+            url: `${SITE_URL}/hakkimizda`,
+            worksFor: {
+                "@id": BUSINESS_ID,
+            },
+            knowsAbout: [
+                "Kentsel dönüşüm danışmanlığı",
+                "6306 sayılı kanun",
+                "Kat karşılığı inşaat sözleşmesi",
+                "İmar ve emsal analizi",
+                "Şerefiye ve arsa payı değerleme",
+            ],
+            sameAs: [
+                "https://www.linkedin.com/in/g%C3%B6ktu%C4%9F-usta-2007993a8/",
+            ],
         },
-        { "@type": "AdministrativeArea", name: "Çankaya" },
-        { "@type": "AdministrativeArea", name: "Yenimahalle" },
-        { "@type": "AdministrativeArea", name: "Keçiören" },
-        { "@type": "AdministrativeArea", name: "Sincan" },
-        { "@type": "AdministrativeArea", name: "Etimesgut" },
+        {
+            "@type": ["Organization", "ProfessionalService", "LocalBusiness"],
+            "@id": BUSINESS_ID,
+            name: "KD Ankara - Kentsel Dönüşüm Danışmanlığı",
+            alternateName: ["KD Ankara", "Kentsel Dönüşüm Ankara"],
+            url: SITE_URL,
+            logo: {
+                "@type": "ImageObject",
+                "@id": `${SITE_URL}/#logo`,
+                url: `${SITE_URL}/assets/logo.png`,
+                width: 512,
+                height: 512,
+            },
+            image: [`${SITE_URL}/assets/logo.png`],
+            description:
+                "Ankara'da mülk sahipleri için bağımsız kentsel dönüşüm danışmanlığı, riskli yapı rehberliği, imar ve emsal analizi, maliyet projeksiyonu, müteahhit teklif değerlendirme ve malik uzlaşma yönetimi.",
+            disambiguatingDescription:
+                "KD Ankara bir inşaat veya müteahhitlik firması değildir; yalnızca arsa ve mülk sahiplerinin haklarını koruyan bağımsız bir kentsel dönüşüm danışmanlık merkezidir.",
+            telephone: "+90 312 236 10 17",
+            email: "info@kdankara.com",
+            priceRange: "₺₺",
+            founder: {
+                "@id": PERSON_ID,
+            },
+            address: {
+                "@type": "PostalAddress",
+                streetAddress: "Konutkent Mahallesi 2987. Sokak No:18",
+                addressLocality: "Çankaya",
+                addressRegion: "Ankara",
+                postalCode: "06810",
+                addressCountry: "TR",
+            },
+            geo: {
+                "@type": "GeoCoordinates",
+                latitude: 39.87619840902843,
+                longitude: 32.66279052508028,
+            },
+            openingHours: ["Mo-Fr 09:00-18:00", "Sa 10:00-14:00"],
+            areaServed: [
+                {
+                    "@type": "City",
+                    name: "Ankara",
+                    sameAs: "https://www.wikidata.org/wiki/Q3640",
+                },
+                { "@type": "AdministrativeArea", name: "Çankaya" },
+                { "@type": "AdministrativeArea", name: "Yenimahalle" },
+                { "@type": "AdministrativeArea", name: "Keçiören" },
+                { "@type": "AdministrativeArea", name: "Sincan" },
+                { "@type": "AdministrativeArea", name: "Etimesgut" },
+            ],
+            knowsAbout: [
+                "Kentsel dönüşüm danışmanlığı",
+                "6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun",
+                "Riskli yapı tespiti rehberliği",
+                "İmar analizi ve emsal (KAKS) hesaplama",
+                "Arsa payı ve şerefiye analizi",
+                "Kat karşılığı inşaat sözleşmesi denetimi",
+                "İnşaat maliyet projeksiyonu",
+                "Müteahhit teklif değerlendirmesi",
+                "Malik uzlaşma yönetimi",
+                "Teknik şartname hazırlığı",
+            ],
+            hasOfferCatalog: {
+                "@type": "OfferCatalog",
+                name: "KD Ankara Kentsel Dönüşüm Danışmanlık Hizmetleri",
+                itemListElement: [
+                    {
+                        "@type": "Offer",
+                        itemOffered: {
+                            "@type": "Service",
+                            name: "Ücretsiz Kentsel Dönüşüm Ön Analizi",
+                            url: `${SITE_URL}/on-analiz`,
+                            provider: { "@id": BUSINESS_ID },
+                            areaServed: { "@type": "City", name: "Ankara" },
+                        },
+                    },
+                    {
+                        "@type": "Offer",
+                        itemOffered: {
+                            "@type": "Service",
+                            name: "İmar ve Emsal Analizi",
+                            url: `${SITE_URL}/hizmetler`,
+                            provider: { "@id": BUSINESS_ID },
+                            areaServed: { "@type": "City", name: "Ankara" },
+                        },
+                    },
+                    {
+                        "@type": "Offer",
+                        itemOffered: {
+                            "@type": "Service",
+                            name: "Müteahhit Teklif Değerlendirme ve Sözleşme Denetimi",
+                            url: `${SITE_URL}/hizmetler`,
+                            provider: { "@id": BUSINESS_ID },
+                            areaServed: { "@type": "City", name: "Ankara" },
+                        },
+                    },
+                    {
+                        "@type": "Offer",
+                        itemOffered: {
+                            "@type": "Service",
+                            name: "Malik Uzlaşma Yönetimi ve Şerefiye Analizi",
+                            url: `${SITE_URL}/hizmetler`,
+                            provider: { "@id": BUSINESS_ID },
+                            areaServed: { "@type": "City", name: "Ankara" },
+                        },
+                    },
+                ],
+            },
+            sameAs: [
+                "https://www.instagram.com/kentsel_donusum_ankara/",
+                "https://www.facebook.com/profile.php?id=61587153058423",
+            ],
+            contactPoint: [
+                {
+                    "@type": "ContactPoint",
+                    telephone: "+90 312 236 10 17",
+                    contactType: "customer service",
+                    areaServed: "TR",
+                    availableLanguage: ["Turkish"],
+                },
+                {
+                    "@type": "ContactPoint",
+                    telephone: "+90 533 682 09 42",
+                    contactType: "sales",
+                    areaServed: "TR",
+                    availableLanguage: ["Turkish"],
+                },
+            ],
+        },
+        {
+            "@type": "WebSite",
+            "@id": WEBSITE_ID,
+            url: SITE_URL,
+            name: SITE_NAME,
+            description:
+                "Ankara kentsel dönüşüm danışmanlığı, imar ve emsal analizi ve ücretsiz hesaplama araçları.",
+            publisher: {
+                "@id": BUSINESS_ID,
+            },
+            inLanguage: "tr-TR",
+        },
     ],
-    knowsAbout: [
-        "Kentsel dönüşüm danışmanlığı",
-        "Riskli yapı tespiti rehberliği",
-        "İmar analizi ve emsal hesaplama",
-        "Arsa payı analizi",
-        "İnşaat maliyet projeksiyonu",
-        "Müteahhit teklif değerlendirmesi",
-        "Malik uzlaşma yönetimi",
-        "Teknik şartname hazırlığı",
-    ],
-    hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "KD Ankara Hizmetleri",
-        itemListElement: [
-            {
-                "@type": "Offer",
-                itemOffered: {
-                    "@type": "Service",
-                    name: "Kentsel Dönüşüm Ön Analizi",
-                    provider: { "@id": BUSINESS_ID },
-                    areaServed: { "@type": "City", name: "Ankara" },
-                },
-            },
-            {
-                "@type": "Offer",
-                itemOffered: {
-                    "@type": "Service",
-                    name: "İmar ve Emsal Analizi",
-                    provider: { "@id": BUSINESS_ID },
-                    areaServed: { "@type": "City", name: "Ankara" },
-                },
-            },
-            {
-                "@type": "Offer",
-                itemOffered: {
-                    "@type": "Service",
-                    name: "Müteahhit Teklif Değerlendirme",
-                    provider: { "@id": BUSINESS_ID },
-                    areaServed: { "@type": "City", name: "Ankara" },
-                },
-            },
-            {
-                "@type": "Offer",
-                itemOffered: {
-                    "@type": "Service",
-                    name: "Malik Uzlaşma Yönetimi",
-                    provider: { "@id": BUSINESS_ID },
-                    areaServed: { "@type": "City", name: "Ankara" },
-                },
-            },
-        ],
-    },
-    sameAs: [
-        "https://www.instagram.com/kentsel_donusum_ankara/",
-        "https://www.linkedin.com/in/g%C3%B6ktu%C4%9F-usta-2007993a8/",
-        "https://www.facebook.com/profile.php?id=61587153058423",
-    ],
-    contactPoint: {
-        "@type": "ContactPoint",
-        telephone: "+90 312 236 10 17",
-        contactType: "customer service",
-        areaServed: "TR",
-        availableLanguage: ["Turkish"],
-    },
-};
-
-/* ===== SCHEMA.ORG: WebSite ===== */
-const websiteSchema = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": WEBSITE_ID,
-    url: SITE_URL,
-    name: SITE_NAME,
-    description: "Ankara kentsel dönüşüm danışmanlığı ve strateji merkezi.",
-    publisher: {
-        "@id": BUSINESS_ID,
-    },
-    inLanguage: "tr-TR",
 };
 
 export default function RootLayout({
@@ -271,29 +272,11 @@ export default function RootLayout({
                 <link rel="preconnect" href="https://www.googletagmanager.com" />
                 <link rel="dns-prefetch" href="https://www.google-analytics.com" />
 
-                {/* Schema.org JSON-LD */}
+                {/* Schema.org Birleşik JSON-LD */}
                 <script
                     type="application/ld+json"
                     dangerouslySetInnerHTML={{
-                        __html: JSON.stringify(personSchema),
-                    }}
-                />
-                <script
-                    type="application/ld+json"
-                    dangerouslySetInnerHTML={{
-                        __html: JSON.stringify(webpageSchema),
-                    }}
-                />
-                <script
-                    type="application/ld+json"
-                    dangerouslySetInnerHTML={{
-                        __html: JSON.stringify(organizationSchema),
-                    }}
-                />
-                <script
-                    type="application/ld+json"
-                    dangerouslySetInnerHTML={{
-                        __html: JSON.stringify(websiteSchema),
+                        __html: JSON.stringify(globalSchema),
                     }}
                 />
             </head>
@@ -302,7 +285,7 @@ export default function RootLayout({
                 {children}
                 <Toaster richColors position="top-right" />
 
-                {/* Google Analytics - afterInteractive ile hızlı aksiyon alan kullanıcıları kaçırmıyoruz */}
+                {/* Google Analytics */}
                 <Script
                     src="https://www.googletagmanager.com/gtag/js?id=G-31TP8L19HS"
                     strategy="afterInteractive"
