@@ -181,7 +181,7 @@ Bu proje özel kullanımdır.
 ## 📧 İletişim
 
 **KD Ankara**
-- 📞 0312 236 10 17 / 0533 682 09 42
+- 📞 0312 236 10 17 / 0532 401 84 06
 - 📧 info@kdankara.com
 - 📍 Konutkent Mah. 2987. Sok. No:18, Çankaya, Ankara
 

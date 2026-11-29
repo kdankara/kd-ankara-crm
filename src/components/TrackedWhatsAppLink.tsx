@@ -11,7 +11,7 @@ interface TrackedWhatsAppLinkProps {
 export default function TrackedWhatsAppLink({ children, className }: TrackedWhatsAppLinkProps) {
     return (
         <a
-            href="https://wa.me/905336820942"
+            href="https://wa.me/905324018406"
             target="_blank"
             rel="noopener noreferrer"
             onClick={trackWhatsAppClick}

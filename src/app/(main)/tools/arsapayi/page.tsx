@@ -344,7 +344,7 @@ export default function ArsaPayi() {
                                     </Button>
                                     <Button 
                                         variant="outline"
-                                        onClick={() => { trackPhoneClick(); window.location.href = 'tel:+905336820942'; }}
+                                        onClick={() => { trackPhoneClick(); window.location.href = 'tel:+905324018406'; }}
                                         className="border-white text-white hover:bg-white/10 px-10 h-14 rounded-2xl font-bold transition-all"
                                     >
                                         Uzmanla Görüşün

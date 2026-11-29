@@ -239,7 +239,7 @@ const globalSchema = {
                 },
                 {
                     "@type": "ContactPoint",
-                    telephone: "+90 533 682 09 42",
+                    telephone: "+90 532 401 84 06",
                     contactType: "sales",
                     areaServed: "TR",
                     availableLanguage: ["Turkish"],

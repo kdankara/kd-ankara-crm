@@ -184,7 +184,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                                 </li>
                                 <li className="flex items-center gap-3">
                                     <Phone className="w-5 h-5 text-accent shrink-0" />
-                                    <span>0533 682 09 42</span>
+                                    <span>0532 401 84 06</span>
                                 </li>
                                 <li className="flex items-center gap-3">
                                     <Mail className="w-5 h-5 text-accent shrink-0" />
@@ -204,7 +204,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             {/* Sticky Mobile CTA */}
             <div className="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 p-3 lg:hidden z-50 flex gap-3 shadow-[0_-5px_20px_rgba(0,0,0,0.05)]">
                 <a
-                    href="https://wa.me/905336820942"
+                    href="https://wa.me/905324018406"
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => trackWhatsAppClick()}

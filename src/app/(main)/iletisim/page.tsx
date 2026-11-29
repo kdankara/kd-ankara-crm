@@ -121,7 +121,7 @@ export default function Contact() {
                                 <div>
                                     <h3 className="font-semibold text-gray-900">Telefon</h3>
                                     <p className="text-gray-600">0312 236 10 17</p>
-                                    <p className="text-gray-600">0533 682 09 42</p>
+                                    <p className="text-gray-600">0532 401 84 06</p>
                                 </div>
                             </div>
 

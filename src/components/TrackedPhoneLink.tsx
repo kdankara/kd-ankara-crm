@@ -9,7 +9,7 @@ interface TrackedPhoneLinkProps {
     phone?: string;
 }
 
-export default function TrackedPhoneLink({ children, className, phone = "+905336820942" }: TrackedPhoneLinkProps) {
+export default function TrackedPhoneLink({ children, className, phone = "+905324018406" }: TrackedPhoneLinkProps) {
     return (
         <a
             href={`tel:${phone}`}

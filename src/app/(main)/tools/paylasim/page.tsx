@@ -526,7 +526,7 @@ export default function Paylasim() {
                         </Button>
                         <Button 
                             variant="outline"
-                            onClick={() => { trackPhoneClick(); window.location.href = 'tel:+905336820942'; }}
+                            onClick={() => { trackPhoneClick(); window.location.href = 'tel:+905324018406'; }}
                             className="border-primary-900 text-primary-900 px-12 h-14 rounded-2xl font-bold text-lg hover:bg-primary-50 transition-all"
                         >
                             Uzmana Sorun
