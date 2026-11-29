@@ -45,6 +45,11 @@ const homePageSchema = {
             isPartOf: { "@id": `${SITE_URL}/#website` },
             about: { "@id": `${SITE_URL}/#business` },
             inLanguage: "tr-TR",
+            // SEO: Sayfanın ana görseli
+            primaryImageOfPage: {
+                "@type": "ImageObject",
+                url: `${SITE_URL}/images/home/ankara-donusum-hero.jpg`,
+            },
         },
         {
             "@type": "HowTo",
@@ -57,7 +62,7 @@ const homePageSchema = {
                 {
                     "@type": "HowToStep",
                     position: 1,
-                    name: "Mevcut Durum Analizi ve Risk Tespiti",
+                    name: "M Mevcut Durum Analizi ve Risk Tespiti",
                     text: "Binanın mevcut imar durumu, arsa payı, yapı yaşı ve riskli yapı koşulları bölgesel verilerle birlikte analiz edilir.",
                 },
                 {
@@ -255,6 +260,18 @@ export default function Home() {
                             </Link>
                             'ya Ankara genelinde kentsel dönüşüm sürecini teknik, hukuki ve stratejik açıdan değerlendirerek daha kontrollü ilerlemenize yardımcı oluyoruz.
                         </p>
+                    </Reveal>
+
+                    {/* GÖRSEL 1: YENİLENMİŞ ANKARA VİZYONU (Tam Genişlikte) */}
+                    <Reveal className="mb-16 container mx-auto" delay={300}>
+                        <img
+                            src="/images/home/ankara-donusum-hero.jpg"
+                            alt="Ankara kentsel dönüşüm kapsamında yenilenmiş modern konut vizyonu"
+                            width={1200}
+                            height={675}
+                            loading="lazy"
+                            className="w-full aspect-video rounded-[2.5rem] object-cover shadow-xl shadow-primary-900/10 border-4 border-white"
+                        />
                     </Reveal>
 
                     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -482,7 +499,7 @@ export default function Home() {
                     <div className="max-w-4xl mx-auto space-y-12">
                         <div className="prose prose-lg prose-slate max-w-none">
                             <h2 className="text-3xl font-bold text-primary-900 mb-8 italic">
-                                Ankara'da Kentsel Dönüşümün Yeni Vizyonu: KD Ankara
+                                Ankara'da Kentsel Dönüşüm의 Yeni Vizyonu: KD Ankara
                             </h2>
 
                             <p>
@@ -500,6 +517,38 @@ export default function Home() {
                                 </Link>{" "}
                                 bölgelerine kadar her parselde farklı imar ve paylaşım modelleri ortaya çıkar. KD Ankara, inşaat veya müteahhitlik yapmayan; yalnızca mülk sahiplerinin menfaatini koruyan bağımsız bir danışmanlık merkezidir.
                             </p>
+
+                            {/* GÖRSEL 2: TEKNİK VE HUKUKİ ANALİZ */}
+                            <Reveal className="my-12 grid md:grid-cols-5 gap-8 items-center bg-gray-50 p-8 rounded-3xl border border-gray-100" delay={150}>
+                                <div className="md:col-span-2">
+                                    <img
+                                        src="/images/home/teknik-hukuki-analiz.jpg"
+                                        alt="KD Ankara uzmanları teknik proje ve hukuki sözleşme inceliyor"
+                                        width={600}
+                                        height={450}
+                                        loading="lazy"
+                                        className="w-full aspect-[4/3] rounded-2xl object-cover shadow-lg"
+                                    />
+                                </div>
+                                <div className="md:col-span-3 prose prose-slate prose-lg mb-0">
+                                    <h4 className="text-2xl font-bold text-primary-900 mt-0">
+                                        72 Saatte Profesyonel Fizibilite ve Şerefiye Analizi
+                                    </h4>
+
+                                    <p className="text-gray-700 leading-relaxed mb-0">
+                                        Ücretsiz ön analiz sonrasında talep edilmesi halinde;{" "}
+                                        <Link href="/tools/emsal" className="text-primary-900 font-bold underline hover:text-accent">
+                                            imar ve emsal analizi
+                                        </Link>
+                                        ,{" "}
+                                        <Link href="/tools/maliyet" className="text-primary-900 font-bold underline hover:text-accent">
+                                            maliyet projeksiyonu
+                                        </Link>
+                                        , paylaşım simülasyonu, <strong>bağımsız şerefiye değerlemesi</strong> ve müteahhit değerlendirme kriterlerini içeren kapsamlı bir <strong>"Stratejik Dönüşüm Raporu"</strong> 72 saat içinde hazırlanır.
+                                    </p>
+                                </div>
+                            </Reveal>
+
 
                             {/* GEO: Yapay zeka motorlarının doğrudan alıntılayabileceği 2026 Ankara özet veri tablosu */}
                             <div className="not-prose my-10 overflow-hidden rounded-2xl border border-gray-200 bg-gray-50/70">
@@ -555,32 +604,6 @@ export default function Home() {
                                 alanlarında ada bazlı değerlendirmeler gündeme gelir. Bu nedenle her mülkü kendi konumu ve mevcut imar verileri üzerinden analiz etmek gerekir.
                             </p>
 
-                            <div className="bg-primary-50 p-10 rounded-[3rem] my-12 border-l-8 border-accent">
-                                <h4 className="text-xl font-bold text-primary-950 mb-4">
-                                    72 Saatte Profesyonel Fizibilite
-                                </h4>
-
-                                <p className="text-gray-700 leading-relaxed mb-0">
-                                    Ücretsiz ön analiz sonrasında talep edilmesi halinde;{" "}
-                                    <Link href="/tools/emsal" className="text-primary-900 font-bold underline hover:text-accent">
-                                        imar ve emsal analizi
-                                    </Link>
-                                    ,{" "}
-                                    <Link href="/tools/maliyet" className="text-primary-900 font-bold underline hover:text-accent">
-                                        maliyet projeksiyonu
-                                    </Link>
-                                    , paylaşım simülasyonu ve müteahhit değerlendirme kriterlerini içeren kapsamlı bir <strong>"Stratejik Dönüşüm Raporu"</strong> hazırlanabilir.
-                                </p>
-                            </div>
-
-                            <h3 className="text-2xl font-bold text-primary-800 mt-10 mb-4">
-                                Neden Şeffaflık Bu Kadar Önemli?
-                            </h3>
-
-                            <p>
-                                Kentsel dönüşümde en önemli konulardan biri belirsizliklerin önceden görünür hale getirilmesidir. Müteahhit tekliflerinin yalnızca paylaşım oranı üzerinden değil; teknik şartname, teminat, süre, sözleşme hükümleri ve proje uygulanabilirliği açısından değerlendirilmesi gerekir.
-                            </p>
-
                             <h3 className="text-2xl font-bold text-primary-800 mt-10 mb-4">
                                 Deprem Güvenliği ve Estetik Bir Arada
                             </h3>
@@ -599,6 +622,19 @@ export default function Home() {
             <section className="py-24 bg-primary-900 text-white">
                 <div className="container mx-auto px-4">
                     <div className="grid lg:grid-cols-2 gap-16 items-center">
+                        {/* GÖRSEL 3: YEŞİL DOKU VE GÜVENLİ YAŞAM */}
+                        <Reveal className="relative" delay={100}>
+                            <img
+                                src="/images/home/ankara-yasam-dokusu.jpg"
+                                alt="Ankara kentsel dönüşüm sonrası yeşil alanlar ve güvenli konutlar"
+                                width={800}
+                                height={600}
+                                loading="lazy"
+                                className="w-full aspect-[4/3] rounded-[2rem] object-cover shadow-2xl shadow-primary-950/30 border-4 border-primary-800"
+                            />
+                            <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-accent/10 rounded-full blur-2xl -z-10" />
+                        </Reveal>
+
                         <div>
                             <h2 className="text-3xl font-bold mb-6">
                                 Kararı Şansa Bırakmıyoruz,
@@ -617,50 +653,50 @@ export default function Home() {
                                     Hemen Analiz Başlat
                                 </Button>
                             </Link>
-                        </div>
 
-                        <div className="grid sm:grid-cols-2 gap-4">
-                            {[
-                                {
-                                    title: "Arsa Payı ve Mevcut Durum",
-                                    desc: "Binanın mevcut yapısı, arsa payı dağılımı ve mevcut durumun karar sürecine etkisi değerlendirilir.",
-                                },
-                                {
-                                    title: "Bölgesel Potansiyel",
-                                    desc: "Bulunduğunuz bölgenin imar yapısı, emsal durumu ve dönüşüm potansiyeli birlikte ele alınır.",
-                                },
-                                {
-                                    title: "Teklif Yapısı Analizi",
-                                    desc: "Müteahhit tekliflerinde görünen ve görünmeyen farklar, gerçek avantaj ve riskler açısından değerlendirilir.",
-                                },
-                                {
-                                    title: "Süreç Riskleri",
-                                    desc: "Zaman, uygulama, sözleşme ve iletişim kaynaklı risk başlıkları önceden görünür hale getirilir.",
-                                },
-                                {
-                                    title: "Hak Kaybı İhtimali",
-                                    desc: "Yanlış karar, eksik sözleşme veya yetersiz değerlendirme nedeniyle oluşabilecek hak kaybı ihtimalleri kontrol edilir.",
-                                },
-                            ].map((item, i) => (
-                                <div
-                                    key={i}
-                                    className={`flex items-start gap-4 bg-primary-800/50 p-5 rounded-lg border border-primary-700 hover:bg-primary-800 transition-all group ${
-                                        i === 4 ? "sm:col-span-2" : ""
-                                    }`}
-                                >
-                                    <CheckCircle className="w-6 h-6 text-accent shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
+                            <div className="grid sm:grid-cols-2 gap-4 mt-12">
+                                {[
+                                    {
+                                        title: "Arsa Payı ve Mevcut Durum",
+                                        desc: "Binanın mevcut yapısı, arsa payı dağılımı ve mevcut durumun karar sürecine etkisi değerlendirilir.",
+                                    },
+                                    {
+                                        title: "Bölgesel Potansiyel",
+                                        desc: "Bulunduğunuz bölgenin imar yapısı, emsal durumu ve dönüşüm potansiyeli birlikte ele alınır.",
+                                    },
+                                    {
+                                        title: "Teklif Yapısı Analizi",
+                                        desc: "Müteahhit tekliflerinde görünen ve görünmeyen farklar, gerçek avantaj ve riskler açısından değerlendirilir.",
+                                    },
+                                    {
+                                        title: "Süreç Riskleri",
+                                        desc: "Zaman, uygulama, sözleşme ve iletişim kaynaklı risk başlıkları önceden görünür hale getirilir.",
+                                    },
+                                    {
+                                        title: "Hak Kaybı İhtimali",
+                                        desc: "Yanlış karar, eksik sözleşme veya yetersiz değerlendirme nedeniyle oluşabilecek hak kaybı ihtimalleri kontrol edilir.",
+                                    },
+                                ].map((item, i) => (
+                                    <div
+                                        key={i}
+                                        className={`flex items-start gap-4 bg-primary-800/50 p-5 rounded-lg border border-primary-700 hover:bg-primary-800 transition-all group ${
+                                            i === 4 ? "sm:col-span-2" : ""
+                                        }`}
+                                    >
+                                        <CheckCircle className="w-6 h-6 text-accent shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
 
-                                    <div>
-                                        <h3 className="text-base font-semibold text-white mb-1.5">
-                                            {item.title}
-                                        </h3>
+                                        <div>
+                                            <h3 className="text-base font-semibold text-white mb-1.5">
+                                                {item.title}
+                                            </h3>
 
-                                        <p className="text-sm text-primary-200 leading-relaxed">
-                                            {item.desc}
-                                        </p>
+                                            <p className="text-sm text-primary-200 leading-relaxed">
+                                                {item.desc}
+                                            </p>
+                                        </div>
                                     </div>
-                                </div>
-                            ))}
+                                ))}
+                            </div>
                         </div>
                     </div>
                 </div>

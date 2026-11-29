@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://kdankara.com
+Sitemap: https://kdankara.com/sitemap.xml
