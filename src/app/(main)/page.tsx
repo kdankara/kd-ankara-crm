@@ -11,6 +11,7 @@ import {
     Scale,
     MapPin,
     Phone,
+    ChevronRight,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -45,7 +46,6 @@ const homePageSchema = {
             isPartOf: { "@id": `${SITE_URL}/#website` },
             about: { "@id": `${SITE_URL}/#business` },
             inLanguage: "tr-TR",
-            // SEO: Sayfanın ana görseli
             primaryImageOfPage: {
                 "@type": "ImageObject",
                 url: `${SITE_URL}/images/home/ankara-donusum-hero.jpg`,
@@ -62,7 +62,7 @@ const homePageSchema = {
                 {
                     "@type": "HowToStep",
                     position: 1,
-                    name: "M Mevcut Durum Analizi ve Risk Tespiti",
+                    name: "Mevcut Durum Analizi ve Risk Tespiti",
                     text: "Binanın mevcut imar durumu, arsa payı, yapı yaşı ve riskli yapı koşulları bölgesel verilerle birlikte analiz edilir.",
                 },
                 {
@@ -96,7 +96,7 @@ const homePageSchema = {
 
 export default function Home() {
     return (
-        <div className="flex flex-col min-h-screen">
+        <div className="flex flex-col min-h-screen bg-[#f4f6f9]">
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{
@@ -105,42 +105,48 @@ export default function Home() {
             />
 
             {/* =====================================================
-                HERO
+                HERO + MIMARI VİTRİN + ALT İKON ŞERİDİ
             ====================================================== */}
-            <section className="relative bg-primary-950 text-white pt-20 pb-32 lg:pt-32 lg:pb-48 overflow-hidden">
-                <div
-                    className="absolute inset-0 z-0 opacity-10"
-                    style={{
-                        backgroundImage:
-                            "radial-gradient(circle at 2px 2px, rgba(255,255,255,0.15) 1px, transparent 0)",
-                        backgroundSize: "40px 40px",
-                    }}
-                />
+            <section className="relative bg-[#0a1d3b] text-white overflow-hidden border-b border-slate-300/20">
+                {/* Sağ Tarafta Arka Planla Bütünleşen Mimari Bina Görseli */}
+                <div className="absolute inset-0 z-0">
+                    <img
+                        src="/images/home/ankara-donusum-hero.jpg"
+                        alt="Ankara kentsel dönüşüm kapsamında yenilenmiş modern konut vizyonu"
+                        width={1600}
+                        height={900}
+                        className="w-full h-full object-cover object-right lg:object-center opacity-35 lg:opacity-85"
+                    />
+                    {/* Sol Lacivertten Sağa Doğru Mimari Degrade Geçişi */}
+                    <div className="absolute inset-0 bg-gradient-to-r from-[#081730] via-[#0d2449]/95 lg:via-[#0f2952]/85 to-[#0a1d3b]/30" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#071326] via-transparent to-[#0a1d3b]/50" />
+                </div>
 
-                <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary-900/50 to-transparent pointer-events-none" />
-
-                <div className="container mx-auto px-4 relative z-10">
-                    <div className="grid lg:grid-cols-2 gap-16 items-center">
-                        {/* Left Column */}
+                <div className="container mx-auto px-4 relative z-10 pt-14 pb-16 lg:pt-24 lg:pb-24">
+                    <div className="max-w-2xl">
                         <Reveal immediate>
-                            <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-sm font-medium text-accent-100 mb-8 border border-white/10">
-                                <span className="w-2 h-2 bg-accent rounded-full animate-pulse" />
-                                Ücretsiz Kentsel Dönüşüm Ön Analizi
-                            </div>
+                            <p className="text-accent-400 font-semibold tracking-wider uppercase text-xs sm:text-sm mb-3">
+                                Veriye Dayalı Bağımsız Dönüşüm Merkezi
+                            </p>
 
-                            <h1 className="text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight mb-6 text-white max-w-2xl">
-                                Ankara Kentsel Dönüşüm Danışmanlığı | Haklarınızı Güvenceye Alın
+                            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-[1.18] tracking-tight text-white mb-5 drop-shadow-sm">
+                                Ankara Kentsel Dönüşüm Danışmanlığı
+                                <span className="sr-only"> | </span>
+                                <span className="block text-slate-100 mt-1.5 font-semibold">
+                                    Haklarınızı Güvenceye Alın.
+                                </span>
                             </h1>
 
-                            <p className="text-lg text-primary-200 mb-10 max-w-xl leading-relaxed">
+                            <p className="text-base sm:text-lg text-slate-200/95 mb-8 max-w-xl leading-relaxed">
                                 Binanızın kat karşılığı oranını, arsa payı değerini ve müteahhit sözleşme şartlarını bağımsız uzmanlarımızla ücretsiz analiz edin.
                             </p>
 
-                            <div className="flex flex-col sm:flex-row gap-4">
+                            {/* Kurumsal Çift Buton Grubu */}
+                            <div className="flex flex-col sm:flex-row gap-3.5">
                                 <Link href="#hero-analysis-form" className="hidden sm:block">
                                     <Button
                                         size="lg"
-                                        className="bg-accent hover:bg-accent-600 text-white font-bold h-14 px-8 shadow-xl shadow-accent/20 w-full sm:w-auto"
+                                        className="bg-gradient-to-b from-[#f97316] to-[#d9530f] hover:from-[#fb923c] hover:to-[#ea580c] text-white font-bold h-13 px-8 rounded-md border border-orange-300/30 shadow-[0_10px_25px_rgba(217,83,15,0.35)]"
                                     >
                                         Ücretsiz Ön Analiz Başlat
                                     </Button>
@@ -149,177 +155,301 @@ export default function Home() {
                                 <TrackedPhoneLink className="sm:hidden">
                                     <Button
                                         size="lg"
-                                        className="bg-accent hover:bg-accent-600 text-white font-bold h-14 px-8 shadow-xl shadow-accent/20 w-full"
+                                        className="bg-gradient-to-b from-[#f97316] to-[#d9530f] text-white font-bold h-13 px-8 rounded-md border border-orange-300/30 w-full"
                                     >
                                         <Phone className="w-5 h-5 mr-2" />
                                         Bizi Arayın
                                     </Button>
                                 </TrackedPhoneLink>
 
-                                <TrackedWhatsAppLink>
+                                <Link href="/hizmetler">
                                     <Button
                                         size="lg"
                                         variant="outline"
-                                        className="w-full sm:w-auto border-primary-700 bg-primary-900/50 hover:bg-primary-800 text-white h-14 px-8"
+                                        className="w-full sm:w-auto border-slate-300/45 bg-[#0b1d3a]/65 hover:bg-white/15 hover:border-white text-white font-medium h-13 px-8 rounded-md backdrop-blur-sm"
                                     >
-                                        WhatsApp'tan Bilgi Al
+                                        Hizmetleri Gör
                                     </Button>
-                                </TrackedWhatsAppLink>
+                                </Link>
                             </div>
 
-                            <div className="mt-8 flex flex-wrap gap-3 text-xs text-primary-100">
-                                <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/10 px-3 py-2">
-                                    <ShieldCheck className="h-4 w-4 text-accent" />
-                                    <span>✓ %100 Bağımsız Danışmanlık</span>
-                                </div>
-                                <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/10 px-3 py-2">
-                                    <FileSearch className="h-4 w-4 text-accent" />
-                                    <span>✓ Ücretsiz Ön Analiz Raporu</span>
-                                </div>
-                                <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/10 px-3 py-2">
-                                    <Scale className="h-4 w-4 text-accent" />
-                                    <span>✓ Hukuki ve Teknik Sözleşme Desteği</span>
-                                </div>
-                            </div>
-
-                            <div className="mt-12 flex items-center gap-8 text-sm text-primary-300">
-                                <div className="flex items-center gap-2">
-                                    <CheckCircle className="w-5 h-5 text-accent" />
-                                    <span>500+ Başarılı Analiz</span>
-                                </div>
-
-                                <div className="flex items-center gap-2">
-                                    <CheckCircle className="w-5 h-5 text-accent" />
-                                    <span>Şeffaf Süreç</span>
-                                </div>
+                            {/* Güven Göstergeleri */}
+                            <div className="mt-9 pt-6 border-t border-white/15 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs sm:text-sm text-slate-200">
+                                <span className="inline-flex items-center gap-2">
+                                    <ShieldCheck className="h-4 w-4 text-accent-400 shrink-0" />
+                                    %100 Bağımsız Danışmanlık
+                                </span>
+                                <span className="inline-flex items-center gap-2">
+                                    <FileSearch className="h-4 w-4 text-accent-400 shrink-0" />
+                                    500+ Başarılı Analiz
+                                </span>
+                                <span className="inline-flex items-center gap-2">
+                                    <Scale className="h-4 w-4 text-accent-400 shrink-0" />
+                                    Hukuki & Teknik Sözleşme Desteği
+                                </span>
                             </div>
                         </Reveal>
+                    </div>
+                </div>
 
-                        {/* Right Column */}
-                        <Reveal className="relative" delay={200} immediate>
-                            <div className="absolute -inset-4 bg-accent/20 rounded-2xl blur-3xl -z-10" />
-                            <div id="hero-analysis-form" className="scroll-mt-24">
-                                <HomepageAnalysisForm />
-                            </div>
-                        </Reveal>
+                {/* Alt Koyu Cam İkon Şeridi (Hedef Görseldeki Çizgili Yatay Bar) */}
+                <div className="relative z-10 bg-[#071428]/90 backdrop-blur-md border-t border-white/15">
+                    <div className="container mx-auto px-4">
+                        <div className="grid grid-cols-2 md:grid-cols-5 divide-y md:divide-y-0 md:divide-x divide-white/15">
+                            {[
+                                { icon: FileSearch, title: "İmar & Emsal", href: "/tools/emsal" },
+                                { icon: BarChart3, title: "Maliyet Analizi", href: "/tools/maliyet" },
+                                { icon: Building2, title: "Gelir Tahmini", href: "/tools/daire" },
+                                { icon: Users, title: "Paylaşım Oranı", href: "/tools/paylasim" },
+                                { icon: Shield, title: "Yasal Güvence", href: "/surec" },
+                            ].map((item, i) => (
+                                <Link
+                                    key={i}
+                                    href={item.href}
+                                    className="flex items-center justify-center gap-3 py-4 px-3 group hover:bg-white/5 transition-colors"
+                                >
+                                    <item.icon className="w-5 h-5 text-slate-200 group-hover:text-accent-400 transition-colors shrink-0" />
+                                    <span className="font-semibold text-slate-100 text-xs sm:text-sm group-hover:text-white tracking-wide">
+                                        {item.title}
+                                    </span>
+                                </Link>
+                            ))}
+                        </div>
                     </div>
                 </div>
             </section>
 
             {/* =====================================================
-                METHODOLOGY STRIP
+                NASIL ÇALIŞIR? (OK ADIMLI ŞERİT + 5 ADIM DETAYI)
             ====================================================== */}
-            <div className="bg-white border-b border-gray-100 py-12 relative z-20 -mt-8 mx-auto w-[calc(100%-2rem)] md:w-[calc(100%-4rem)] max-w-6xl rounded-xl shadow-lg">
-                <div className="grid grid-cols-2 md:grid-cols-5 gap-8">
-                    {[
-                        { icon: FileSearch, title: "İmar & Emsal", href: "/tools/emsal" },
-                        { icon: BarChart3, title: "Maliyet Analizi", href: "/tools/maliyet" },
-                        { icon: Building2, title: "Gelir Tahmini", href: "/tools/daire" },
-                        { icon: Users, title: "Paylaşım Oranı", href: "/tools/paylasim" },
-                        { icon: Shield, title: "Yasal Güvence", href: "/surec" },
-                    ].map((item, i) => (
-                        <Link
-                            key={i}
-                            href={item.href}
-                            className="flex flex-col items-center text-center gap-3 group transition-transform hover:-translate-y-1"
-                        >
-                            <div className="w-12 h-12 bg-primary-50 rounded-full flex items-center justify-center text-primary-700 group-hover:bg-accent group-hover:text-white transition-colors">
-                                <item.icon className="w-6 h-6" />
-                            </div>
-
-                            <span className="font-semibold text-gray-700 text-sm group-hover:text-accent transition-colors">
-                                {item.title}
-                            </span>
-                        </Link>
-                    ))}
-                </div>
-            </div>
-
-            {/* =====================================================
-                HOW IT WORKS
-            ====================================================== */}
-            <section className="py-24 bg-gray-50">
+            <section className="py-16 lg:py-20 bg-gradient-to-b from-[#f8fafc] to-[#e9eef5] border-b border-slate-200">
                 <div className="container mx-auto px-4">
-                    <Reveal className="text-center mb-16">
-                        <span className="text-accent font-semibold tracking-wide uppercase text-sm">
-                            Süreç Nasıl İşliyor?
-                        </span>
+                    <Reveal className="text-center mb-10">
+                        <div className="flex items-center justify-center gap-4 mb-3">
+                            <span className="h-px w-12 sm:w-24 bg-slate-300" />
+                            <h2 className="text-2xl sm:text-3xl font-bold text-[#0d2242]">
+                                Süreç Nasıl İşliyor?
+                            </h2>
+                            <span className="h-px w-12 sm:w-24 bg-slate-300" />
+                        </div>
 
-                        <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mt-2 mb-4">
-                            5 Adımda Güvenli Kentsel Dönüşüm Yol Haritası
-                        </h2>
-
-                        <p className="text-gray-600 max-w-2xl mx-auto">
+                        <p className="text-slate-600 max-w-2xl mx-auto text-sm sm:text-base">
                             KD Ankara olarak,{" "}
-                            <Link href="/yenimahalle-kentsel-donusum" className="text-primary-800 font-semibold underline decoration-accent/40 hover:text-accent">
+                            <Link href="/yenimahalle-kentsel-donusum" className="text-[#0d2242] font-semibold underline decoration-accent/50 hover:text-accent">
                                 Yenimahalle
                             </Link>
-                            'den{" "}
-                            <Link href="/cankaya-kentsel-donusum" className="text-primary-800 font-semibold underline decoration-accent/40 hover:text-accent">
+                            &apos;den{" "}
+                            <Link href="/cankaya-kentsel-donusum" className="text-[#0d2242] font-semibold underline decoration-accent/50 hover:text-accent">
                                 Çankaya
                             </Link>
-                            'ya Ankara genelinde kentsel dönüşüm sürecini teknik, hukuki ve stratejik açıdan değerlendirerek daha kontrollü ilerlemenize yardımcı oluyoruz.
+                            &apos;ya Ankara genelinde kentsel dönüşüm sürecini 5 güvenli adımda yönetiyoruz.
                         </p>
                     </Reveal>
 
-                    {/* GÖRSEL 1: YENİLENMİŞ ANKARA VİZYONU (Tam Genişlikte) */}
-                    <Reveal className="mb-16 container mx-auto" delay={300}>
-                        <img
-                            src="/images/home/ankara-donusum-hero.jpg"
-                            alt="Ankara kentsel dönüşüm kapsamında yenilenmiş modern konut vizyonu"
-                            width={1200}
-                            height={675}
-                            loading="lazy"
-                            className="w-full aspect-video rounded-[2.5rem] object-cover shadow-xl shadow-primary-900/10 border-4 border-white"
-                        />
-                    </Reveal>
+                    {/* Hedef Görseldeki Geçmeli Ok Şeridi (Özet Akış) */}
+                    <div className="max-w-5xl mx-auto mb-12 rounded-lg overflow-hidden shadow-[0_12px_30px_rgba(13,34,66,0.12)] border border-slate-300/80 grid md:grid-cols-3">
+                        <div className="bg-white px-6 py-5 flex items-center justify-between border-b md:border-b-0 md:border-r border-slate-200">
+                            <div className="flex items-center gap-3.5">
+                                <span className="w-8 h-8 rounded-full bg-gradient-to-b from-[#f97316] to-[#d9530f] text-white font-bold text-sm flex items-center justify-center shrink-0 shadow">
+                                    1
+                                </span>
+                                <span className="font-bold text-[#0d2242] text-sm sm:text-base">
+                                    Bilgilerinizi Gönderin
+                                </span>
+                            </div>
+                            <ChevronRight className="w-5 h-5 text-slate-400 hidden md:block shrink-0" />
+                        </div>
 
-                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {[
-                            {
-                                step: "01",
-                                title: "Mevcut Durum Analizi ve Risk Tespiti",
-                                desc: "Süreç, binanızın mevcut durumu ve risklerinin değerlendirilmesiyle başlar. İmar durumu, yapı yaşı, teknik koşullar ve bölgesel veriler birlikte ele alınarak ilk tablo netleştirilir.",
-                            },
-                            {
-                                step: "02",
-                                title: "Stratejik Planlama ve Uygun Modelin Belirlenmesi",
-                                desc: "Binanızın bulunduğu bölge, mevcut yapı özellikleri ve beklentiler doğrultusunda en uygun dönüşüm yaklaşımı belirlenir.",
-                            },
-                            {
-                                step: "03",
-                                title: "Teknik Şartname ve Müteahhit Seçimi",
-                                desc: "Tekliflerin sağlıklı değerlendirilebilmesi için teknik çerçeve netleştirilir, uygun müteahhit yapısı ve seçim kriterleri belirlenir.",
-                            },
-                            {
-                                step: "04",
-                                title: "Hukuki Sözleşme ve Süreç Güvencesi",
-                                desc: "Hak kaybı yaşamamak için sözleşme yapısı, yükümlülükler ve kritik maddeler dikkatle değerlendirilir.",
-                            },
-                            {
-                                step: "05",
-                                title: "Yapım Denetimi ve Anahtar Teslim Takibi",
-                                desc: "Uygulama aşamasında işin planlanan kalite, zaman ve teknik şartlara uygun ilerlemesi takip edilir.",
-                            },
-                        ].map((item, index) => (
-                            <Reveal
-                                key={index}
-                                delay={index * 100}
-                                className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative group hover:shadow-md transition-shadow"
-                            >
-                                <div className="text-6xl font-bold text-gray-100 absolute top-4 right-4 group-hover:text-accent/10 transition-colors">
-                                    {item.step}
-                                </div>
+                        <div className="bg-[#34507b] text-white px-6 py-5 flex items-center justify-between border-b md:border-b-0 md:border-r border-white/15">
+                            <div className="flex items-center gap-3.5">
+                                <span className="w-8 h-8 rounded-full bg-white text-[#0d2242] font-bold text-sm flex items-center justify-center shrink-0 shadow">
+                                    2
+                                </span>
+                                <span className="font-bold text-sm sm:text-base">
+                                    72 Saatte Ön Analiz
+                                </span>
+                            </div>
+                            <ChevronRight className="w-5 h-5 text-slate-200 hidden md:block shrink-0" />
+                        </div>
 
-                                <div className="relative z-10">
-                                    <h3 className="text-xl font-bold text-gray-900 mb-4">
+                        <div className="bg-[#12284c] text-white px-6 py-5 flex items-center gap-3.5">
+                            <span className="w-8 h-8 rounded-full bg-white text-[#0d2242] font-bold text-sm flex items-center justify-center shrink-0 shadow">
+                                3
+                            </span>
+                            <span className="font-bold text-sm sm:text-base">
+                                Detaylı Rapor & Sözleşme Güvencesi
+                            </span>
+                        </div>
+                    </div>
+
+                    {/* 5 Adımda Güvenli Kentsel Dönüşüm Yol Haritası Kartları */}
+                    <div className="max-w-6xl mx-auto">
+                        <h3 className="text-lg sm:text-xl font-bold text-[#0d2242] text-center mb-6">
+                            5 Adımda Güvenli Kentsel Dönüşüm Yol Haritası
+                        </h3>
+                        <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-4">
+                            {[
+                                {
+                                    step: "01",
+                                    title: "Mevcut Durum Analizi ve Risk Tespiti",
+                                    desc: "İmar durumu, yapı yaşı, arsa payı ve bölgesel veriler birlikte ele alınarak ilk tablo netleştirilir.",
+                                },
+                                {
+                                    step: "02",
+                                    title: "Stratejik Planlama ve Uygun Model",
+                                    desc: "Bulunduğunuz bölge ve malik beklentileri doğrultusunda en uygun dönüşüm yaklaşımı belirlenir.",
+                                },
+                                {
+                                    step: "03",
+                                    title: "Teknik Şartname ve Müteahhit Seçimi",
+                                    desc: "Tekliflerin kıyaslanabilmesi için teknik çerçeve ve müteahhit seçim kriterleri netleştirilir.",
+                                },
+                                {
+                                    step: "04",
+                                    title: "Hukuki Sözleşme ve Süreç Güvencesi",
+                                    desc: "Hak kaybı yaşamamak için sözleşme yapısı, teminatlar ve kritik maddeler denetlenir.",
+                                },
+                                {
+                                    step: "05",
+                                    title: "Yapım Denetimi ve Anahtar Teslim",
+                                    desc: "Uygulama aşamasında işin planlanan kalite, zaman ve teknik şartlara uygunluğu takip edilir.",
+                                },
+                            ].map((item, index) => (
+                                <Reveal
+                                    key={index}
+                                    delay={index * 80}
+                                    className="bg-white p-5 rounded-lg shadow-sm border border-slate-200/90 border-t-4 border-t-[#163563] hover:border-t-accent transition-all"
+                                >
+                                    <span className="text-xs font-extrabold tracking-widest text-accent uppercase block mb-2">
+                                        ADIM {item.step}
+                                    </span>
+                                    <h4 className="text-base font-bold text-[#0d2242] mb-2 leading-snug">
                                         {item.title}
-                                    </h3>
-
-                                    <p className="text-gray-600 leading-relaxed">
+                                    </h4>
+                                    <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
                                         {item.desc}
                                     </p>
-                                </div>
+                                </Reveal>
+                            ))}
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* =====================================================
+                HİZMETLERİMİZ (KOYU LACİVERT SİLÜET ÜZERİNDE CAM KARTLAR)
+            ====================================================== */}
+            <section className="relative py-20 lg:py-24 bg-[#0b1f3f] text-white overflow-hidden border-b border-slate-300/20">
+                {/* Silik Şehir Silüeti Dokusu */}
+                <div className="absolute inset-0 z-0">
+                    <img
+                        src="/images/home/ankara-donusum-hero.jpg"
+                        alt=""
+                        aria-hidden="true"
+                        className="w-full h-full object-cover opacity-10 mix-blend-luminosity"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-b from-[#091a36]/95 via-[#0f2952]/90 to-[#08162e]/95" />
+                </div>
+
+                <div className="container mx-auto px-4 relative z-10">
+                    <Reveal className="text-center mb-14">
+                        <div className="flex items-center justify-center gap-4 mb-3">
+                            <span className="h-px w-12 sm:w-28 bg-slate-400/30" />
+                            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight">
+                                Size Hangi Aşamada Destek Oluyoruz?
+                            </h2>
+                            <span className="h-px w-12 sm:w-28 bg-slate-400/30" />
+                        </div>
+                        <p className="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto">
+                            Kentsel dönüşüm sürecinin her aşamasında, ihtiyacınıza uygun doğru adımı veriye dayalı olarak netleştiriyoruz.
+                        </p>
+                    </Reveal>
+
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
+                        {[
+                            {
+                                title: "Ön Analiz",
+                                desc: "Binanızın mevcut imar durumu, arsa payı dağılımı ve yapısal risklerinin ilk değerlendirmesini sunuyoruz.",
+                                bullets: [
+                                    "İmar Durumu & Emsal Kontrolü",
+                                    "Arsa Payı Dağılım İncelemesi",
+                                    "Bölgesel Dönüşüm Potansiyeli",
+                                ],
+                                href: "/on-analiz",
+                                cta: "Analiz Al",
+                                primary: true,
+                            },
+                            {
+                                title: "Teklif Değerlendirme",
+                                desc: "Müteahhitlerden gelen teklifleri yalnızca m² bazında değil, teknik ve finansal açıdan analiz ediyoruz.",
+                                bullets: [
+                                    "Maliyet & Paylaşım Oranı Kıyaslama",
+                                    "Teknik Şartname Kalite Kontrolü",
+                                    "Teminat & Finansal Yeterlilik",
+                                ],
+                                href: "/muteahhit",
+                                cta: "Detayları İncele",
+                                primary: true,
+                            },
+                            {
+                                title: "Malik Uzlaşma Yönetimi",
+                                desc: "Malikler arasındaki iletişim ve karar alma sürecini şeffaf, veriye dayalı koordinasyonla yönetiyoruz.",
+                                bullets: [
+                                    "Bağımsız Şerefiye Değerlemesi",
+                                    "%51 Salt Çoğunluk Süreç Yönetimi",
+                                    "Şeffaf Bilgilendirme Toplantıları",
+                                ],
+                                href: "/hizmetler",
+                                cta: "Detayları İncele",
+                                primary: false,
+                            },
+                            {
+                                title: "Hukuki & Teknik Kalkan",
+                                desc: "Sözleşmelerden devlet desteği başvurularına ve ruhsat takibine kadar tüm süreçte yanınızdayız.",
+                                bullets: [
+                                    "Noter Kat Karşılığı Sözleşme Denetimi",
+                                    "Kira Yardımı & Destek Başvuruları",
+                                    "Ruhsat ve Yapım Kalite Takibi",
+                                ],
+                                href: "/surec",
+                                cta: "Süreç Detayları",
+                                primary: false,
+                            },
+                        ].map((card, i) => (
+                            <Reveal
+                                key={i}
+                                delay={i * 90}
+                                className="rounded-lg border border-slate-300/25 bg-gradient-to-b from-[#173768]/60 to-[#0b1e3b]/80 backdrop-blur-md p-6 flex flex-col shadow-[0_15px_35px_rgba(3,10,24,0.45)] hover:border-slate-200/50 transition-all"
+                            >
+                                <h3 className="text-xl font-bold text-white pb-3 mb-4 border-b border-white/15">
+                                    {card.title}
+                                </h3>
+
+                                <p className="text-slate-200/90 text-sm leading-relaxed mb-5">
+                                    {card.desc}
+                                </p>
+
+                                <ul className="space-y-2.5 text-xs sm:text-sm text-slate-100 mb-7 grow">
+                                    {card.bullets.map((b, idx) => (
+                                        <li key={idx} className="flex items-start gap-2.5">
+                                            <span className="text-accent-400 font-bold leading-5 shrink-0">▸</span>
+                                            <span>{b}</span>
+                                        </li>
+                                    ))}
+                                </ul>
+
+                                <Link href={card.href} className="mt-auto">
+                                    <span
+                                        className={`w-full inline-flex items-center justify-center gap-2 h-10 px-4 rounded-md text-sm font-semibold transition-all ${
+                                            card.primary
+                                                ? "bg-gradient-to-b from-[#f97316] to-[#d9530f] hover:from-[#fb923c] hover:to-[#ea580c] text-white border border-orange-300/30 shadow-md"
+                                                : "bg-[#091830]/80 hover:bg-white/15 text-white border border-slate-300/35"
+                                        }`}
+                                    >
+                                        {card.cta}
+                                        <ArrowRight className="w-4 h-4" />
+                                    </span>
+                                </Link>
                             </Reveal>
                         ))}
                     </div>
@@ -327,264 +457,248 @@ export default function Home() {
             </section>
 
             {/* =====================================================
-                WHY KD ANKARA
+                NELERİ KONTROL EDİYORUZ? + YAN YANA GÖRSEL VİTRİN
             ====================================================== */}
-            <section className="py-24 bg-white relative z-10 border-b border-gray-100">
+            <section className="relative py-20 bg-gradient-to-r from-[#091a36] via-[#122c56] to-[#1a3a6c] text-white border-b border-slate-300/20 overflow-hidden">
+                <div className="container mx-auto px-4 relative z-10">
+                    <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center max-w-7xl mx-auto">
+                        {/* Sol Sütun: Kontrol Listesi */}
+                        <div className="lg:col-span-5">
+                            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
+                                Kararı Şansa Bırakmıyoruz,
+                                <span className="block text-accent-400 mt-1">
+                                    Neleri Kontrol Ediyoruz?
+                                </span>
+                            </h2>
+
+                            <p className="text-slate-200/90 text-sm sm:text-base mb-6 leading-relaxed">
+                                Kentsel dönüşüm sürecinde yalnızca teklif oranlarını değil; haklarınızı, potansiyelinizi ve olası riskleri uçtan uca inceliyoruz:
+                            </p>
+
+                            <ul className="space-y-3.5 mb-8">
+                                {[
+                                    {
+                                        title: "Arsa Payı ve Mevcut Durum",
+                                        desc: "Mevcut yapı, arsa payı dağılımı ve şerefiye dengesi.",
+                                    },
+                                    {
+                                        title: "Bölgesel İmar & Emsal Potansiyeli",
+                                        desc: "İlçe bazlı güncel imar durumu ve maksimum kazanım.",
+                                    },
+                                    {
+                                        title: "Müteahhit Teklif Yapısı Analizi",
+                                        desc: "Görünen ve görünmeyen sözleşme farklarının kıyaslanması.",
+                                    },
+                                    {
+                                        title: "Süreç ve Uygulama Riskleri",
+                                        desc: "Zaman, teminat, bina tamamlama sigortası ve teknik şartname.",
+                                    },
+                                    {
+                                        title: "Hak Kaybı İhtimali Denetimi",
+                                        desc: "Eksik sözleşme maddelerine karşı tam hukuki/teknik koruma.",
+                                    },
+                                ].map((item, i) => (
+                                    <li key={i} className="flex items-start gap-3 bg-[#08162e]/55 border border-white/10 rounded-md p-3.5">
+                                        <span className="w-2 h-2 rounded-sm bg-accent-400 mt-2 shrink-0" />
+                                        <div>
+                                            <h3 className="text-sm sm:text-base font-semibold text-white">
+                                                {item.title}
+                                            </h3>
+                                            <p className="text-xs sm:text-sm text-slate-300 mt-0.5">
+                                                {item.desc}
+                                            </p>
+                                        </div>
+                                    </li>
+                                ))}
+                            </ul>
+
+                            <Link href="#hero-analysis-form">
+                                <Button className="bg-gradient-to-b from-[#f97316] to-[#d9530f] hover:from-[#fb923c] hover:to-[#ea580c] text-white font-bold px-7 h-12 rounded-md border border-orange-300/30">
+                                    Hemen Analiz Başlat
+                                    <ArrowRight className="w-4 h-4 ml-2" />
+                                </Button>
+                            </Link>
+                        </div>
+
+                        {/* Sağ Sütun: Hedef Görseldeki Çift Çerçeveli Dönüşüm Karşılaştırma Vitrini */}
+                        <div className="lg:col-span-7">
+                            <div className="grid sm:grid-cols-2 gap-5 relative items-stretch">
+                                {/* Sol Görsel Kartı */}
+                                <Reveal className="rounded-lg overflow-hidden border border-slate-300/30 bg-[#0b1d3a] shadow-2xl flex flex-col">
+                                    <div className="bg-gradient-to-r from-[#38537d] to-[#283f63] py-2.5 px-4 text-center border-b border-white/20">
+                                        <span className="text-sm font-bold tracking-wide text-white uppercase">
+                                            1. Teknik & Hukuki İnceleme
+                                        </span>
+                                    </div>
+                                    <div className="relative aspect-[4/3] grow">
+                                        <img
+                                            src="/images/home/teknik-hukuki-analiz.jpg"
+                                            alt="KD Ankara uzmanları teknik proje ve hukuki sözleşme inceliyor"
+                                            width={600}
+                                            height={450}
+                                            loading="lazy"
+                                            className="w-full h-full object-cover"
+                                        />
+                                    </div>
+                                    <div className="p-3.5 bg-[#091830] text-xs text-slate-200 text-center">
+                                        72 saatte imar, emsal, maliyet ve sözleşme risk analizi
+                                    </div>
+                                </Reveal>
+
+                                {/* Orta Geçiş Oku (Masaüstü) */}
+                                <div className="hidden sm:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-gradient-to-b from-[#f97316] to-[#d9530f] border-2 border-white items-center justify-center shadow-xl">
+                                    <ArrowRight className="w-5 h-5 text-white" />
+                                </div>
+
+                                {/* Sağ Görsel Kartı */}
+                                <Reveal delay={150} className="rounded-lg overflow-hidden border border-slate-300/30 bg-[#0b1d3a] shadow-2xl flex flex-col">
+                                    <div className="bg-gradient-to-r from-[#163563] to-[#0f274c] py-2.5 px-4 text-center border-b border-white/20">
+                                        <span className="text-sm font-bold tracking-wide text-accent-300 uppercase">
+                                            2. Güvenli & Değerli Yaşam
+                                        </span>
+                                    </div>
+                                    <div className="relative aspect-[4/3] grow">
+                                        <img
+                                            src="/images/home/ankara-yasam-dokusu.jpg"
+                                            alt="Ankara kentsel dönüşüm sonrası yeşil alanlar ve güvenli konutlar"
+                                            width={800}
+                                            height={600}
+                                            loading="lazy"
+                                            className="w-full h-full object-cover"
+                                        />
+                                    </div>
+                                    <div className="p-3.5 bg-[#091830] text-xs text-slate-200 text-center">
+                                        Hak kaybı olmadan depreme dayanıklı, yüksek değerli konutlar
+                                    </div>
+                                </Reveal>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* =====================================================
+                NEDEN KD ANKARA + 2026 ANKARA VERİ TABLOSU (GEO & SEO)
+            ====================================================== */}
+            <section className="py-20 bg-white border-b border-slate-200">
                 <div className="container mx-auto px-4">
-                    <Reveal className="text-center mb-16">
-                        <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    {/* Neden KD Ankara? 3 Sütun Kurumsal Kutu */}
+                    <Reveal className="text-center mb-12">
+                        <h2 className="text-2xl sm:text-3xl font-bold text-[#0d2242] mb-2">
                             Neden KD Ankara Danışmanlık?
                         </h2>
-
-                        <p className="text-xl text-gray-600 font-medium">
-                            Sürecinizi Şansa Değil, Uzmanına Bırakın
+                        <p className="text-slate-600 font-medium">
+                            Sürecinizi Şansa Değil, Bağımsız Uzmanlığa Bırakın
                         </p>
                     </Reveal>
 
-                    <div className="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
-                        <Reveal className="bg-white p-8 rounded-2xl border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:-translate-y-2 hover:shadow-[0_20px_40px_rgb(0,0,0,0.08)] transition-all duration-300 group">
-                            <div className="w-14 h-14 bg-primary-50 rounded-2xl flex items-center justify-center text-primary-700 mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
-                                <ShieldCheck className="w-7 h-7" />
+                    <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto mb-20">
+                        <Reveal className="bg-[#f8fafc] p-7 rounded-lg border border-slate-200 border-t-4 border-t-[#0d2242] shadow-sm">
+                            <div className="w-12 h-12 bg-[#0d2242] rounded-lg flex items-center justify-center text-white mb-5">
+                                <ShieldCheck className="w-6 h-6 text-accent-400" />
                             </div>
-                            <h3 className="text-xl font-bold text-gray-900 mb-4">
+                            <h3 className="text-lg font-bold text-[#0d2242] mb-3">
                                 Tamamen Şeffaf ve Tarafsız Yönetim
                             </h3>
-                            <p className="text-gray-600 leading-relaxed">
-                                Biz müteahhit değil, <strong>sizin tarafınızdaki</strong> danışmanlarız. Görüşmelerde mülk sahiplerinin hak ve menfaatlerini gözetir, gizli maliyetler veya son dakika sürprizleri yaşamamanız için her aşamada şeffaf raporlama sunarız.
+                            <p className="text-slate-600 text-sm leading-relaxed">
+                                Biz müteahhit değil, <strong>sizin tarafınızdaki</strong> danışmanlarız. Görüşmelerde mülk sahiplerinin hak ve menfaatlerini gözetir, her aşamada şeffaf raporlama sunarız.
                             </p>
                         </Reveal>
 
-                        <Reveal className="bg-white p-8 rounded-2xl border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:-translate-y-2 hover:shadow-[0_20px_40px_rgb(0,0,0,0.08)] transition-all duration-300 group">
-                            <div className="w-14 h-14 bg-accent/10 rounded-2xl flex items-center justify-center text-accent mb-6 group-hover:bg-accent group-hover:text-white transition-colors">
-                                <Scale className="w-7 h-7" />
+                        <Reveal className="bg-[#f8fafc] p-7 rounded-lg border border-slate-200 border-t-4 border-t-accent shadow-sm">
+                            <div className="w-12 h-12 bg-[#0d2242] rounded-lg flex items-center justify-center text-white mb-5">
+                                <Scale className="w-6 h-6 text-accent-400" />
                             </div>
-                            <h3 className="text-xl font-bold text-gray-900 mb-4">
+                            <h3 className="text-lg font-bold text-[#0d2242] mb-3">
                                 Uçtan Uca Teknik ve Hukuki Kalkan
                             </h3>
-                            <p className="text-gray-600 leading-relaxed">
-                                Süreciniz sadece inşaattan ibaret değildir. Zemin etüdünden karot alımına, <strong>hak kaybını önlemeye yönelik</strong> sözleşme kontrollerinden ruhsat takibine kadar teknik ve hukuki süreçlerin koordinasyonunu sağlıyoruz.
+                            <p className="text-slate-600 text-sm leading-relaxed">
+                                Zemin etüdünden karot alımına, <strong>hak kaybını önlemeye yönelik</strong> sözleşme kontrollerinden ruhsat takibine kadar teknik ve hukuki süreçlerin koordinasyonunu sağlıyoruz.
                             </p>
                         </Reveal>
 
-                        <Reveal className="bg-white p-8 rounded-2xl border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:-translate-y-2 hover:shadow-[0_20px_40px_rgb(0,0,0,0.08)] transition-all duration-300 group">
-                            <div className="w-14 h-14 bg-primary-50 rounded-2xl flex items-center justify-center text-primary-700 mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
-                                <MapPin className="w-7 h-7" />
+                        <Reveal className="bg-[#f8fafc] p-7 rounded-lg border border-slate-200 border-t-4 border-t-[#0d2242] shadow-sm">
+                            <div className="w-12 h-12 bg-[#0d2242] rounded-lg flex items-center justify-center text-white mb-5">
+                                <MapPin className="w-6 h-6 text-accent-400" />
                             </div>
-                            <h3 className="text-xl font-bold text-gray-900 mb-4">
+                            <h3 className="text-lg font-bold text-[#0d2242] mb-3">
                                 Ankara İmar Mevzuatına Hakimiyet
                             </h3>
-                            <p className="text-gray-600 leading-relaxed">
-                                <Link href="/cankaya-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 hover:text-accent">Çankaya</Link>,{" "}
-                                <Link href="/yenimahalle-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 hover:text-accent">Yenimahalle</Link>,{" "}
-                                <Link href="/kecioren-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 hover:text-accent">Keçiören</Link> ve{" "}
-                                <Link href="/sincan-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 hover:text-accent">Sincan</Link> gibi ilçelerdeki imar yapısını ve bölgesel farklılıkları dikkate alarak değerlendirme yapıyoruz.
+                            <p className="text-slate-600 text-sm leading-relaxed">
+                                <Link href="/cankaya-kentsel-donusum" className="text-[#0d2242] font-semibold underline decoration-accent/50 hover:text-accent">Çankaya</Link>,{" "}
+                                <Link href="/yenimahalle-kentsel-donusum" className="text-[#0d2242] font-semibold underline decoration-accent/50 hover:text-accent">Yenimahalle</Link>,{" "}
+                                <Link href="/kecioren-kentsel-donusum" className="text-[#0d2242] font-semibold underline decoration-accent/50 hover:text-accent">Keçiören</Link> ve{" "}
+                                <Link href="/sincan-kentsel-donusum" className="text-[#0d2242] font-semibold underline decoration-accent/50 hover:text-accent">Sincan</Link> gibi ilçelerdeki imar yapısını ve bölgesel farklılıkları dikkate alarak değerlendirme yapıyoruz.
                             </p>
                         </Reveal>
                     </div>
-                </div>
-            </section>
 
-            {/* =====================================================
-                SERVICES PREVIEW
-            ====================================================== */}
-            <section className="py-24">
-                <div className="container mx-auto px-4">
-                    <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
-                        <Reveal className="max-w-3xl">
-                            <h2 className="text-3xl font-bold text-gray-900 mb-4">
-                                Size Hangi Aşamada Destek Oluyoruz?
+                    {/* Ankara Kentsel Dönüşüm Vizyonu & 2026 GEO Veri Tablosu */}
+                    <div className="max-w-4xl mx-auto">
+                        <div className="prose prose-slate max-w-none">
+                            <h2 className="text-2xl sm:text-3xl font-bold text-[#0d2242] mb-5">
+                                Ankara&apos;da Kentsel Dönüşümün Yeni Vizyonu: KD Ankara
                             </h2>
 
-                            <p className="text-gray-600 text-lg">
-                                Kentsel dönüşüm sürecinin her aşamasında, ihtiyacınıza uygun doğru adımı birlikte netleştiriyoruz.
-                            </p>
-                        </Reveal>
-
-                        <Link href="/hizmetler">
-                            <Button
-                                variant="outline"
-                                className="gap-2 shrink-0 border-gray-300"
-                            >
-                                Tüm Hizmetleri İncele
-                                <ArrowRight className="w-4 h-4" />
-                            </Button>
-                        </Link>
-                    </div>
-
-                    <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                        {/* Service 1 */}
-                        <div className="bg-white border border-gray-200 rounded-2xl p-8 hover:border-accent hover:shadow-xl transition-all group flex flex-col h-full">
-                            <div className="w-12 h-12 bg-primary-50 rounded-xl flex items-center justify-center text-primary-600 mb-6 group-hover:bg-accent/10 group-hover:text-accent transition-colors">
-                                <FileSearch className="w-6 h-6" />
-                            </div>
-
-                            <h3 className="text-xl font-bold text-gray-900 mb-3">
-                                Ön Analiz
-                            </h3>
-
-                            <p className="text-gray-600 text-sm leading-relaxed grow">
-                                Binanızın mevcut imar durumu, arsa payı dağılımı ve yapısal risklerinin veriye dayalı ilk değerlendirmesini sunuyoruz. Ankara'nın güncel imar yapısı ışığında mülkünüzün potansiyelini değerlendirin.
-                            </p>
-
-                            <Link href="/on-analiz" className="mt-4 text-xs font-bold text-accent uppercase tracking-wider flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                                Analiz Al <ArrowRight className="w-3 h-3" />
-                            </Link>
-                        </div>
-
-                        {/* Service 2 */}
-                        <div className="bg-white border border-gray-200 rounded-2xl p-8 hover:border-accent hover:shadow-xl transition-all group flex flex-col h-full">
-                            <div className="w-12 h-12 bg-primary-50 rounded-xl flex items-center justify-center text-primary-600 mb-6 group-hover:bg-accent/10 group-hover:text-accent transition-colors">
-                                <BarChart3 className="w-6 h-6" />
-                            </div>
-
-                            <h3 className="text-xl font-bold text-gray-900 mb-3">
-                                Teklif Değerlendirme
-                            </h3>
-
-                            <p className="text-gray-600 text-sm leading-relaxed grow">
-                                Müteahhitlerden gelen teklifleri sadece m² bazında değil; malzeme kalitesi, teminatlar, teknik şartname ve finansal sürdürülebilirlik açısından tarafsız bir gözle analiz ediyoruz.
-                            </p>
-
-                            <Link href="/muteahhit" className="mt-4 text-xs font-bold text-accent uppercase tracking-wider flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                                Detaylı İncele <ArrowRight className="w-3 h-3" />
-                            </Link>
-                        </div>
-
-                        {/* Service 3 */}
-                        <div className="bg-white border border-gray-200 rounded-2xl p-8 hover:border-accent hover:shadow-xl transition-all group flex flex-col h-full">
-                            <div className="w-12 h-12 bg-primary-50 rounded-xl flex items-center justify-center text-primary-600 mb-6 group-hover:bg-accent/10 group-hover:text-accent transition-colors">
-                                <Users className="w-6 h-6" />
-                            </div>
-
-                            <h3 className="text-xl font-bold text-gray-900 mb-3">
-                                Malik Uzlaşma Yönetimi
-                            </h3>
-
-                            <p className="text-gray-600 text-sm leading-relaxed grow">
-                                Malikler arasındaki iletişim ve uzlaşma sorunlarını profesyonel bir koordinasyon yaklaşımıyla yönetiyor, karar alma sürecinin daha sağlıklı ilerlemesine yardımcı oluyoruz.
-                            </p>
-
-                            <Link href="/hizmetler" className="mt-4 text-xs font-bold text-accent uppercase tracking-wider flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                                Rehberi Okuyun <ArrowRight className="w-3 h-3" />
-                            </Link>
-                        </div>
-
-                        {/* Service 4 */}
-                        <div className="bg-white border border-gray-200 rounded-2xl p-8 hover:border-accent hover:shadow-xl transition-all group flex flex-col h-full">
-                            <div className="w-12 h-12 bg-primary-50 rounded-xl flex items-center justify-center text-primary-600 mb-6 group-hover:bg-accent/10 group-hover:text-accent transition-colors">
-                                <Shield className="w-6 h-6" />
-                            </div>
-
-                            <h3 className="text-xl font-bold text-gray-900 mb-3">
-                                Hukuki & Teknik Kalkan
-                            </h3>
-
-                            <p className="text-gray-600 text-sm leading-relaxed grow">
-                                Kentsel dönüşüm sözleşmelerinden tahliye süreçlerine, devlet desteği başvurularından ruhsat takibine kadar ilgili teknik ve hukuki süreçlerde mülk sahiplerine koordinasyon desteği sağlıyoruz.
-                            </p>
-
-                            <Link href="/surec" className="mt-4 text-xs font-bold text-accent uppercase tracking-wider flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                                Süreç Detayları <ArrowRight className="w-3 h-3" />
-                            </Link>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* =====================================================
-                ANKARA CONTEXT + CITABLE 2026 DATA TABLE (GEO)
-            ====================================================== */}
-            <section className="py-24 bg-white border-t border-gray-100">
-                <div className="container mx-auto px-4">
-                    <div className="max-w-4xl mx-auto space-y-12">
-                        <div className="prose prose-lg prose-slate max-w-none">
-                            <h2 className="text-3xl font-bold text-primary-900 mb-8 italic">
-                                Ankara'da Kentsel Dönüşüm의 Yeni Vizyonu: KD Ankara
-                            </h2>
-
-                            <p>
+                            <p className="text-slate-700 leading-relaxed">
                                 Ankara kentsel dönüşüm süreci, 6306 sayılı Kanun kapsamındaki güncel yasal kurallar, ilçe bazlı imar emsalleri ve şerefiye dengesi gözetilerek veriye dayalı şekilde yönetilmelidir.{" "}
-                                <Link href="/cankaya-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors">
+                                <Link href="/cankaya-kentsel-donusum" className="text-[#0d2242] font-semibold underline decoration-accent/50 underline-offset-4 hover:text-accent">
                                     Çankaya kentsel dönüşüm
                                 </Link>{" "}
                                 projelerinden{" "}
-                                <Link href="/yenimahalle-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors">
+                                <Link href="/yenimahalle-kentsel-donusum" className="text-[#0d2242] font-semibold underline decoration-accent/50 underline-offset-4 hover:text-accent">
                                     Yenimahalle kentsel dönüşüm
                                 </Link>{" "}
                                 ve{" "}
-                                <Link href="/sincan-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors">
+                                <Link href="/sincan-kentsel-donusum" className="text-[#0d2242] font-semibold underline decoration-accent/50 underline-offset-4 hover:text-accent">
                                     Sincan kentsel dönüşüm
                                 </Link>{" "}
-                                bölgelerine kadar her parselde farklı imar ve paylaşım modelleri ortaya çıkar. KD Ankara, inşaat veya müteahhitlik yapmayan; yalnızca mülk sahiplerinin menfaatini koruyan bağımsız bir danışmanlık merkezidir.
+                                bölgelerine kadar her parselde farklı imar ve paylaşım modelleri ortaya çıkar. Ücretsiz ön analiz sonrasında talep edilmesi halinde;{" "}
+                                <Link href="/tools/emsal" className="text-[#0d2242] font-semibold underline hover:text-accent">
+                                    imar ve emsal analizi
+                                </Link>
+                                ,{" "}
+                                <Link href="/tools/maliyet" className="text-[#0d2242] font-semibold underline hover:text-accent">
+                                    maliyet projeksiyonu
+                                </Link>
+                                , paylaşım simülasyonu ve bağımsız şerefiye değerlemesini içeren kapsamlı <strong>&quot;Stratejik Dönüşüm Raporu&quot;</strong> 72 saat içinde hazırlanır.
                             </p>
 
-                            {/* GÖRSEL 2: TEKNİK VE HUKUKİ ANALİZ */}
-                            <Reveal className="my-12 grid md:grid-cols-5 gap-8 items-center bg-gray-50 p-8 rounded-3xl border border-gray-100" delay={150}>
-                                <div className="md:col-span-2">
-                                    <img
-                                        src="/images/home/teknik-hukuki-analiz.jpg"
-                                        alt="KD Ankara uzmanları teknik proje ve hukuki sözleşme inceliyor"
-                                        width={600}
-                                        height={450}
-                                        loading="lazy"
-                                        className="w-full aspect-[4/3] rounded-2xl object-cover shadow-lg"
-                                    />
-                                </div>
-                                <div className="md:col-span-3 prose prose-slate prose-lg mb-0">
-                                    <h4 className="text-2xl font-bold text-primary-900 mt-0">
-                                        72 Saatte Profesyonel Fizibilite ve Şerefiye Analizi
-                                    </h4>
-
-                                    <p className="text-gray-700 leading-relaxed mb-0">
-                                        Ücretsiz ön analiz sonrasında talep edilmesi halinde;{" "}
-                                        <Link href="/tools/emsal" className="text-primary-900 font-bold underline hover:text-accent">
-                                            imar ve emsal analizi
-                                        </Link>
-                                        ,{" "}
-                                        <Link href="/tools/maliyet" className="text-primary-900 font-bold underline hover:text-accent">
-                                            maliyet projeksiyonu
-                                        </Link>
-                                        , paylaşım simülasyonu, <strong>bağımsız şerefiye değerlemesi</strong> ve müteahhit değerlendirme kriterlerini içeren kapsamlı bir <strong>"Stratejik Dönüşüm Raporu"</strong> 72 saat içinde hazırlanır.
-                                    </p>
-                                </div>
-                            </Reveal>
-
-
-                            {/* GEO: Yapay zeka motorlarının doğrudan alıntılayabileceği 2026 Ankara özet veri tablosu */}
-                            <div className="not-prose my-10 overflow-hidden rounded-2xl border border-gray-200 bg-gray-50/70">
-                                <div className="bg-primary-900 px-6 py-4 text-white">
-                                    <h3 className="text-lg font-bold">
+                            {/* GEO: 2026 Ankara Özet Veri Tablosu */}
+                            <div className="not-prose my-10 overflow-hidden rounded-lg border border-slate-300 shadow-sm">
+                                <div className="bg-gradient-to-r from-[#0b1d3a] to-[#163563] px-6 py-4 text-white border-b border-slate-300/20">
+                                    <h3 className="text-base sm:text-lg font-bold">
                                         Ankara Kentsel Dönüşüm 2026 Temel Verileri (Özet)
                                     </h3>
-                                    <p className="text-xs text-primary-200 mt-1">
+                                    <p className="text-xs text-slate-300 mt-1">
                                         6306 sayılı Kanun, 7471 sayılı düzenleme ve Ankara güncel piyasa göstergeleri
                                     </p>
                                 </div>
                                 <div className="overflow-x-auto">
-                                    <table className="w-full text-left text-sm text-gray-700">
-                                        <tbody className="divide-y divide-gray-200">
+                                    <table className="w-full text-left text-sm text-slate-700">
+                                        <tbody className="divide-y divide-slate-200">
                                             <tr className="bg-white">
-                                                <th className="px-6 py-4 font-semibold text-gray-900 w-1/3">Karar Çoğunluğu</th>
+                                                <th className="px-6 py-4 font-semibold text-[#0d2242] w-1/3">Karar Çoğunluğu</th>
                                                 <td className="px-6 py-4">Arsa payı bazında <strong>%51 salt çoğunluk</strong> (7471 sayılı Kanun ile 2/3 şartı kaldırıldı).</td>
                                             </tr>
-                                            <tr>
-                                                <th className="px-6 py-4 font-semibold text-gray-900">Riskli Yapı Başvurusu</th>
+                                            <tr className="bg-[#f8fafc]">
+                                                <th className="px-6 py-4 font-semibold text-[#0d2242]">Riskli Yapı Başvurusu</th>
                                                 <td className="px-6 py-4">Tek bir kat malikinin başvurusu yeterlidir; tebligat sonrası <strong>15 gün</strong> itiraz hakkı ve kesinleşme sonrası <strong>60+30 gün</strong> tahliye süresi bulunur.</td>
                                             </tr>
                                             <tr className="bg-white">
-                                                <th className="px-6 py-4 font-semibold text-gray-900">Ankara Kira Yardımı (2026)</th>
+                                                <th className="px-6 py-4 font-semibold text-[#0d2242]">Ankara Kira Yardımı (2026)</th>
                                                 <td className="px-6 py-4">Ev sahiplerine aylık <strong>6.500 TL</strong> (riskli yapılarda 18 ay, riskli/rezerv alanlarda 48 aya kadar), kiracılara tek seferlik <strong>13.000 TL</strong>, sınırlı ayni hak sahiplerine <strong>32.500 TL</strong>.</td>
                                             </tr>
-                                            <tr>
-                                                <th className="px-6 py-4 font-semibold text-gray-900">Destek Başvuru Süresi</th>
+                                            <tr className="bg-[#f8fafc]">
+                                                <th className="px-6 py-4 font-semibold text-[#0d2242]">Destek Başvuru Süresi</th>
                                                 <td className="px-6 py-4">Tahliye veya yıkım tarihinden itibaren en geç <strong>1 yıl</strong> içinde başvurulmalıdır.</td>
                                             </tr>
                                             <tr className="bg-white">
-                                                <th className="px-6 py-4 font-semibold text-gray-900">Ortalama Kat Karşılığı Oranları</th>
-                                                <td className="px-6 py-4">Çankaya <strong>%50 – %55</strong>, Yenimahalle & Batıkent <strong>%45 – %52</strong>, Keçiören <strong>%45 – %50</strong> bandındadır (parsele ve emsale göre değişir).</td>
+                                                <th className="px-6 py-4 font-semibold text-[#0d2242]">Ortalama Kat Karşılığı Oranları</th>
+                                                <td className="px-6 py-4">Çankaya <strong>%50 – %55</strong>, Yenimahalle &amp; Batıkent <strong>%45 – %52</strong>, Keçiören <strong>%45 – %50</strong> bandındadır (parsele ve emsale göre değişir).</td>
                                             </tr>
-                                            <tr>
-                                                <th className="px-6 py-4 font-semibold text-gray-900">Sözleşme Geçerlilik Şartı</th>
+                                            <tr className="bg-[#f8fafc]">
+                                                <th className="px-6 py-4 font-semibold text-[#0d2242]">Sözleşme Geçerlilik Şartı</th>
                                                 <td className="px-6 py-4">Kat karşılığı inşaat sözleşmeleri mutlaka <strong>noterde düzenleme şeklinde</strong> yapılmalı, ruhsat öncesi <strong>Bina Tamamlama Sigortası</strong> veya yasal teminat sağlanmalıdır.</td>
                                             </tr>
                                         </tbody>
@@ -592,24 +706,15 @@ export default function Home() {
                                 </div>
                             </div>
 
-                            <h3 className="text-2xl font-bold text-primary-800 mt-10 mb-4">
-                                Mahalle Bazlı Uzmanlık: Çankaya'dan Keçiören'e
+                            <h3 className="text-xl font-bold text-[#0d2242] mt-8 mb-3">
+                                Mahalle Bazlı Uzmanlık: Çankaya&apos;dan Keçiören&apos;e
                             </h3>
-
-                            <p>
-                                Binanızın değeri yalnızca mevcut yapı özellikleriyle değil, bulunduğu bölgenin imar yapısı ve dönüşüm potansiyeliyle de ilişkilidir. Ayrancı, Bahçelievler ve Gaziosmanpaşa gibi merkezi bölgelerde parsel bazlı yüksek değerleme öne çıkarken, Batıkent veya{" "}
-                                <Link href="/kecioren-kentsel-donusum" className="text-primary-900 font-semibold underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors">
+                            <p className="text-slate-700 leading-relaxed">
+                                Ayrancı, Bahçelievler ve Gaziosmanpaşa gibi merkezi bölgelerde parsel bazlı yüksek değerleme öne çıkarken, Batıkent veya{" "}
+                                <Link href="/kecioren-kentsel-donusum" className="text-[#0d2242] font-semibold underline decoration-accent/50 underline-offset-4 hover:text-accent">
                                     Keçiören kentsel dönüşüm
                                 </Link>{" "}
-                                alanlarında ada bazlı değerlendirmeler gündeme gelir. Bu nedenle her mülkü kendi konumu ve mevcut imar verileri üzerinden analiz etmek gerekir.
-                            </p>
-
-                            <h3 className="text-2xl font-bold text-primary-800 mt-10 mb-4">
-                                Deprem Güvenliği ve Estetik Bir Arada
-                            </h3>
-
-                            <p>
-                                Dönüşüm yalnızca yapının yenilenmesi değil, aynı zamanda yaşam kalitesi ve mülkün gelecekteki kullanım değerinin geliştirilmesi açısından da ele alınır. Modern yapı standartları, enerji verimliliği ve çağdaş mimari yaklaşım birlikte değerlendirildiğinde daha nitelikli yaşam alanları oluşturulur.
+                                alanlarında ada bazlı değerlendirmeler gündeme gelir. Her mülkü kendi konumu, deprem güvenliği ve güncel imar verileri üzerinden analiz ediyoruz.
                             </p>
                         </div>
                     </div>
@@ -617,132 +722,79 @@ export default function Home() {
             </section>
 
             {/* =====================================================
-                TRUST CHECKLIST
+                ÜCRETSİZ ÖN ANALİZ FORM BÖLÜMÜ (CRM BAĞLANTILI)
             ====================================================== */}
-            <section className="py-24 bg-primary-900 text-white">
+            <section id="hero-analysis-form" className="py-20 bg-gradient-to-b from-[#0b1d3a] to-[#10294e] text-white scroll-mt-20 border-b border-slate-300/20">
                 <div className="container mx-auto px-4">
-                    <div className="grid lg:grid-cols-2 gap-16 items-center">
-                        {/* GÖRSEL 3: YEŞİL DOKU VE GÜVENLİ YAŞAM */}
-                        <Reveal className="relative" delay={100}>
-                            <img
-                                src="/images/home/ankara-yasam-dokusu.jpg"
-                                alt="Ankara kentsel dönüşüm sonrası yeşil alanlar ve güvenli konutlar"
-                                width={800}
-                                height={600}
-                                loading="lazy"
-                                className="w-full aspect-[4/3] rounded-[2rem] object-cover shadow-2xl shadow-primary-950/30 border-4 border-primary-800"
-                            />
-                            <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-accent/10 rounded-full blur-2xl -z-10" />
-                        </Reveal>
-
-                        <div>
-                            <h2 className="text-3xl font-bold mb-6">
-                                Kararı Şansa Bırakmıyoruz,
-                                <br />
-                                <span className="text-accent">
-                                    Bunları Kontrol Ediyoruz
-                                </span>
+                    <div className="grid lg:grid-cols-12 gap-12 items-center max-w-6xl mx-auto">
+                        <div className="lg:col-span-5">
+                            <span className="text-accent-400 font-semibold uppercase tracking-wider text-xs block mb-2">
+                                Bağımsız Uzman Değerlendirmesi
+                            </span>
+                            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4 leading-snug">
+                                Binanız İçin Ücretsiz Ön Analiz Başlatın
                             </h2>
-
-                            <p className="text-primary-200 mb-8 leading-relaxed">
-                                Kentsel dönüşüm sürecinde yalnızca teklif değil; haklarınızı, potansiyelinizi ve olası riskleri birlikte değerlendiriyoruz.
+                            <p className="text-slate-200/90 text-sm sm:text-base leading-relaxed mb-6">
+                                Formu doldurun; uzman ekibimiz parselinizin imar durumunu, kat karşılığı potansiyelini ve dönüşüm yol haritasını inceleyip size ulaşsın.
                             </p>
-
-                            <Link href="/on-analiz">
-                                <Button className="bg-white text-primary-900 hover:bg-gray-100 font-bold">
-                                    Hemen Analiz Başlat
-                                </Button>
-                            </Link>
-
-                            <div className="grid sm:grid-cols-2 gap-4 mt-12">
-                                {[
-                                    {
-                                        title: "Arsa Payı ve Mevcut Durum",
-                                        desc: "Binanın mevcut yapısı, arsa payı dağılımı ve mevcut durumun karar sürecine etkisi değerlendirilir.",
-                                    },
-                                    {
-                                        title: "Bölgesel Potansiyel",
-                                        desc: "Bulunduğunuz bölgenin imar yapısı, emsal durumu ve dönüşüm potansiyeli birlikte ele alınır.",
-                                    },
-                                    {
-                                        title: "Teklif Yapısı Analizi",
-                                        desc: "Müteahhit tekliflerinde görünen ve görünmeyen farklar, gerçek avantaj ve riskler açısından değerlendirilir.",
-                                    },
-                                    {
-                                        title: "Süreç Riskleri",
-                                        desc: "Zaman, uygulama, sözleşme ve iletişim kaynaklı risk başlıkları önceden görünür hale getirilir.",
-                                    },
-                                    {
-                                        title: "Hak Kaybı İhtimali",
-                                        desc: "Yanlış karar, eksik sözleşme veya yetersiz değerlendirme nedeniyle oluşabilecek hak kaybı ihtimalleri kontrol edilir.",
-                                    },
-                                ].map((item, i) => (
-                                    <div
-                                        key={i}
-                                        className={`flex items-start gap-4 bg-primary-800/50 p-5 rounded-lg border border-primary-700 hover:bg-primary-800 transition-all group ${
-                                            i === 4 ? "sm:col-span-2" : ""
-                                        }`}
-                                    >
-                                        <CheckCircle className="w-6 h-6 text-accent shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
-
-                                        <div>
-                                            <h3 className="text-base font-semibold text-white mb-1.5">
-                                                {item.title}
-                                            </h3>
-
-                                            <p className="text-sm text-primary-200 leading-relaxed">
-                                                {item.desc}
-                                            </p>
-                                        </div>
-                                    </div>
-                                ))}
+                            <div className="space-y-3 text-sm text-slate-200 border-t border-white/15 pt-6">
+                                <div className="flex items-center gap-3">
+                                    <CheckCircle className="w-5 h-5 text-accent-400 shrink-0" />
+                                    <span>KD Ankara müteahhit değildir; yalnızca mülk sahiplerini korur.</span>
+                                </div>
+                                <div className="flex items-center gap-3">
+                                    <CheckCircle className="w-5 h-5 text-accent-400 shrink-0" />
+                                    <span>Hiçbir taahhüt veya ücret gerektirmez.</span>
+                                </div>
                             </div>
                         </div>
+
+                        <div className="lg:col-span-7 text-gray-900">
+                            <HomepageAnalysisForm />
+                        </div>
                     </div>
                 </div>
             </section>
 
             {/* =====================================================
-                CASE STUDIES
+                CASE STUDIES & FAQ
             ====================================================== */}
             <CaseStudies />
-
-            {/* =====================================================
-                FAQ
-            ====================================================== */}
             <FAQSection />
 
             {/* =====================================================
-                FINAL CTA
+                ALT ÇAĞRI BANDI (HEDEF GÖRSELDEKİ ÇERÇEVELİ LACİVERT KUTU)
             ====================================================== */}
-            <section className="py-20 bg-accent text-white">
-                <div className="container mx-auto px-4 text-center">
-                    <h2 className="text-3xl font-bold mb-6">
-                        Aklınızda Soru İşareti Kalmasın
-                    </h2>
+            <section className="py-16 bg-[#081730] border-t border-slate-300/15">
+                <div className="container mx-auto px-4">
+                    <div className="max-w-4xl mx-auto rounded-lg border border-slate-300/25 bg-gradient-to-b from-[#15315c] to-[#0c1f3d] p-8 sm:p-10 text-center shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
+                        <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
+                            72 Saatte Ön Analiziniz Hazır!
+                        </h2>
+                        <p className="text-slate-200/90 mb-7 max-w-xl mx-auto text-sm sm:text-base">
+                            Binanızın mevcut durumu, dönüşüm potansiyeli veya müteahhit teklif süreciyle ilgili bağımsız değerlendirme almak için hemen başvurun.
+                        </p>
 
-                    <p className="text-accent-100 mb-8 max-w-2xl mx-auto text-lg">
-                        Binanızın mevcut durumu, dönüşüm potansiyeli veya teklif süreciyle ilgili ön değerlendirme almak için bizimle iletişime geçin.
-                    </p>
+                        <div className="flex flex-col sm:flex-row justify-center gap-4">
+                            <Link href="/on-analiz">
+                                <Button
+                                    size="lg"
+                                    className="bg-gradient-to-b from-[#f97316] to-[#d9530f] hover:from-[#fb923c] hover:to-[#ea580c] text-white font-bold h-12 px-8 rounded-md border border-orange-300/30 shadow-lg w-full sm:w-auto"
+                                >
+                                    Hemen Başvurun
+                                    <ArrowRight className="w-4 h-4 ml-2" />
+                                </Button>
+                            </Link>
 
-                    <div className="flex flex-col sm:flex-row justify-center gap-4">
-                        <Link href="/on-analiz">
-                            <Button
-                                size="lg"
-                                className="bg-white text-accent hover:bg-gray-100 font-bold h-14 px-8 w-full sm:w-auto"
-                            >
-                                Ücretsiz Ön Analiz Al
-                            </Button>
-                        </Link>
-
-                        <TrackedWhatsAppLink>
-                            <Button
-                                size="lg"
-                                className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-accent transition-colors h-14 px-8 w-full sm:w-auto font-bold"
-                            >
-                                WhatsApp’tan Bilgi Al
-                            </Button>
-                        </TrackedWhatsAppLink>
+                            <TrackedWhatsAppLink>
+                                <Button
+                                    size="lg"
+                                    className="bg-gradient-to-b from-[#2ea843] to-[#1f7f31] hover:from-[#34bd4c] hover:to-[#25963a] text-white font-bold h-12 px-8 rounded-md border border-green-300/30 shadow-lg w-full sm:w-auto"
+                                >
+                                    WhatsApp İletişim
+                                </Button>
+                            </TrackedWhatsAppLink>
+                        </div>
                     </div>
                 </div>
             </section>

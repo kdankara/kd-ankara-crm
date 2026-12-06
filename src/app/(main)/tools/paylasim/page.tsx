@@ -21,6 +21,18 @@ import { formatCurrency, formatPercentage } from '@/lib/calculators/utils';
 import { openWhatsApp, generateResultSummary } from '@/lib/whatsapp';
 import type { PaylasimInputs, PaylasimResults, DaireResults } from '@/types/calculator';
 
+const getNumericInputValue = (value: number | undefined, blankWhenZero = true) => {
+    const numericValue = Number(value);
+    return Number.isFinite(numericValue) && !(blankWhenZero && numericValue === 0)
+        ? numericValue
+        : '';
+};
+
+const parseNumericInput = (value: string) => {
+    const numericValue = Number(value);
+    return Number.isFinite(numericValue) ? numericValue : 0;
+};
+
 export default function Paylasim() {
     useSEO(
         'Kat Karşılığı Paylaşım Simülatörü',
@@ -48,10 +60,21 @@ export default function Paylasim() {
 
     // Try to load data from Daire calculator on mount
     useEffect(() => {
-        const loaded = loadFromCalculator<DaireResults>('daire', (daireData) => ({
-            toplamDaireAdedi: daireData.tahminiDaireAdedi,
-            ortalamaDaireM2: Math.round(daireData.satilabilirBrutAlan / daireData.tahminiDaireAdedi),
-        }));
+        const loaded = loadFromCalculator<DaireResults>('daire', (daireData) => {
+            const toplamDaireAdedi = Number(daireData.tahminiDaireAdedi);
+            const satilabilirBrutAlan = Number(daireData.satilabilirBrutAlan);
+            const ortalamaDaireM2 = Number.isFinite(toplamDaireAdedi)
+                && toplamDaireAdedi > 0
+                && Number.isFinite(satilabilirBrutAlan)
+                && Number.isFinite(satilabilirBrutAlan / toplamDaireAdedi)
+                ? Math.round(satilabilirBrutAlan / toplamDaireAdedi)
+                : 0;
+
+            return {
+                toplamDaireAdedi: Number.isFinite(toplamDaireAdedi) ? toplamDaireAdedi : 0,
+                ortalamaDaireM2,
+            };
+        });
 
         if (loaded) {
             console.log('Loaded unit data from Daire calculator');
@@ -96,8 +119,8 @@ export default function Paylasim() {
                                     id="toplamDaireAdedi"
                                     type="number"
                                     placeholder="örn. 10"
-                                    value={values.toplamDaireAdedi || ''}
-                                    onChange={(e) => updateField('toplamDaireAdedi', parseInt(e.target.value) || 0)}
+                                    value={getNumericInputValue(values.toplamDaireAdedi, true)}
+                                    onChange={(e) => updateField('toplamDaireAdedi', Math.trunc(parseNumericInput(e.target.value)))}
                                     min="0"
                                     step="1"
                                 />
@@ -115,8 +138,8 @@ export default function Paylasim() {
                                     id="ortalamaDaireM2"
                                     type="number"
                                     placeholder="örn. 100"
-                                    value={values.ortalamaDaireM2}
-                                    onChange={(e) => updateField('ortalamaDaireM2', parseFloat(e.target.value) || 0)}
+                                    value={getNumericInputValue(values.ortalamaDaireM2)}
+                                    onChange={(e) => updateField('ortalamaDaireM2', parseNumericInput(e.target.value))}
                                     min="0"
                                     step="1"
                                 />
@@ -131,8 +154,8 @@ export default function Paylasim() {
                                     id="m2Fiyat"
                                     type="number"
                                     placeholder="örn. 50000"
-                                    value={values.m2Fiyat}
-                                    onChange={(e) => updateField('m2Fiyat', parseFloat(e.target.value) || 0)}
+                                    value={getNumericInputValue(values.m2Fiyat)}
+                                    onChange={(e) => updateField('m2Fiyat', parseNumericInput(e.target.value))}
                                     min="0"
                                     step="1000"
                                 />
@@ -155,8 +178,8 @@ export default function Paylasim() {
                                     id="arsaDegeri"
                                     type="number"
                                     placeholder="0"
-                                    value={values.arsaDegeri || ''}
-                                    onChange={(e) => updateField('arsaDegeri', parseFloat(e.target.value) || 0)}
+                                    value={getNumericInputValue(values.arsaDegeri, true)}
+                                    onChange={(e) => updateField('arsaDegeri', parseNumericInput(e.target.value))}
                                     min="0"
                                     step="100000"
                                 />
@@ -172,8 +195,8 @@ export default function Paylasim() {
                                     id="yikim"
                                     type="number"
                                     placeholder="500000"
-                                    value={values.yikim}
-                                    onChange={(e) => updateField('yikim', parseFloat(e.target.value) || 0)}
+                                    value={getNumericInputValue(values.yikim)}
+                                    onChange={(e) => updateField('yikim', parseNumericInput(e.target.value))}
                                     min="0"
                                     step="50000"
                                 />
@@ -186,8 +209,8 @@ export default function Paylasim() {
                                     id="geciciKonut"
                                     type="number"
                                     placeholder="300000"
-                                    value={values.geciciKonut}
-                                    onChange={(e) => updateField('geciciKonut', parseFloat(e.target.value) || 0)}
+                                    value={getNumericInputValue(values.geciciKonut)}
+                                    onChange={(e) => updateField('geciciKonut', parseNumericInput(e.target.value))}
                                     min="0"
                                     step="50000"
                                 />
@@ -203,8 +226,8 @@ export default function Paylasim() {
                                     id="diger"
                                     type="number"
                                     placeholder="0"
-                                    value={values.diger || ''}
-                                    onChange={(e) => updateField('diger', parseFloat(e.target.value) || 0)}
+                                    value={getNumericInputValue(values.diger, true)}
+                                    onChange={(e) => updateField('diger', parseNumericInput(e.target.value))}
                                     min="0"
                                     step="50000"
                                 />
@@ -282,9 +305,12 @@ export default function Paylasim() {
                                         min="0"
                                         max="100"
                                         step="1"
-                                        value={malikPayOrani}
+                                        value={getNumericInputValue(malikPayOrani, false)}
                                         onChange={(e) => {
-                                            const val = Math.min(100, Math.max(0, parseInt(e.target.value) || 0));
+                                            const numericValue = Number(e.target.value);
+                                            const val = Number.isFinite(numericValue)
+                                                ? Math.min(100, Math.max(0, Math.trunc(numericValue)))
+                                                : 0;
                                             setMalikPayOrani(val);
                                         }}
                                         className="text-2xl font-bold h-14 pl-4 pr-12 border-2 focus:border-primary-500 transition-colors"
