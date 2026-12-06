@@ -10,7 +10,6 @@ import {
     ShieldCheck,
     Scale,
     MapPin,
-    Phone,
     ChevronRight,
 } from "lucide-react";
 
@@ -20,7 +19,6 @@ import dynamic from "next/dynamic";
 import HomepageAnalysisForm from "@/components/forms/HomepageAnalysisForm";
 import Reveal from "@/components/Reveal";
 import TrackedWhatsAppLink from "@/components/TrackedWhatsAppLink";
-import TrackedPhoneLink from "@/components/TrackedPhoneLink";
 
 const FAQSection = dynamic(() => import("@/components/FAQSection"));
 const CaseStudies = dynamic(() => import("@/components/CaseStudies"));
@@ -152,15 +150,14 @@ export default function Home() {
                                     </Button>
                                 </Link>
 
-                                <TrackedPhoneLink className="sm:hidden">
+                                <Link href="#hero-analysis-form" className="sm:hidden">
                                     <Button
                                         size="lg"
                                         className="bg-gradient-to-b from-[#f97316] to-[#d9530f] text-white font-bold h-13 px-8 rounded-md border border-orange-300/30 w-full"
                                     >
-                                        <Phone className="w-5 h-5 mr-2" />
-                                        Bizi Arayın
+                                        Ücretsiz Ön Analiz
                                     </Button>
-                                </TrackedPhoneLink>
+                                </Link>
 
                                 <Link href="/hizmetler">
                                     <Button
