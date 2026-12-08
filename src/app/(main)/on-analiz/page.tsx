@@ -29,7 +29,7 @@ export default function OnAnalizPage() {
                 <div className="absolute inset-0 z-0 opacity-10 bg-[radial-gradient(circle_at_2px_2px,white_1px,transparent_0)] bg-[size:40px_40px]" />
                 <div className="container mx-auto px-4 relative z-10">
                     <div className="grid lg:grid-cols-2 gap-16 items-center max-w-6xl mx-auto">
-                        <motion.div initial={{ opacity: 0, x: -30 }} animate={{ opacity: 1, x: 0 }} className="space-y-8">
+                        <motion.div initial={{ opacity: 0, x: -30 }} animate={{ opacity: 1, x: 0 }} className="min-w-0 space-y-8">
                             <span className="inline-block bg-accent/20 text-accent px-4 py-2 rounded-full text-sm font-bold uppercase tracking-wider mb-2">
                                 Risk Almayın, Veriyle Hareket Edin
                             </span>
@@ -61,7 +61,7 @@ export default function OnAnalizPage() {
                                 ))}
                             </div>
                         </motion.div>
-                        <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} className="relative">
+                        <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} className="relative min-w-0">
                             <div className="absolute -inset-4 bg-accent/20 blur-3xl rounded-full opacity-50 -z-10" />
                             <OnAnalizWizard />
                         </motion.div>

@@ -460,7 +460,7 @@ export default function Home() {
                 <div className="container mx-auto px-4 relative z-10">
                     <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center max-w-7xl mx-auto">
                         {/* Sol Sütun: Kontrol Listesi */}
-                        <div className="lg:col-span-5">
+                        <div className="min-w-0 lg:col-span-5">
                             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
                                 Kararı Şansa Bırakmıyoruz,
                                 <span className="block text-accent-400 mt-1">
@@ -746,7 +746,7 @@ export default function Home() {
                             </div>
                         </div>
 
-                        <div className="lg:col-span-7 text-gray-900">
+                        <div className="min-w-0 lg:col-span-7 text-gray-900">
                             <HomepageAnalysisForm />
                         </div>
                     </div>

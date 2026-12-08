@@ -12,7 +12,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
     return (
-        <div className="min-h-screen flex flex-col font-sans text-gray-900">
+        <div className="min-h-screen min-w-0 overflow-x-clip flex flex-col font-sans text-gray-900">
             {/* Top Bar - Kurumsal Koyu Lacivert İnce Şerit */}
             <div className="bg-[#071326] text-slate-300 py-2 text-xs hidden md:block border-b border-white/10">
                 <div className="container mx-auto px-4 flex justify-between items-center">
@@ -130,7 +130,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             </header>
 
             {/* Main Content */}
-            <main className="flex-grow">
+            <main className="min-w-0 overflow-x-clip flex-grow">
                 {children}
             </main>
 

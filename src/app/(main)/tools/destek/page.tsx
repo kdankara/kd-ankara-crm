@@ -332,7 +332,7 @@ export default function Destek() {
                                 </p>
                                 <Button 
                                     onClick={() => navigate.push('/on-analiz')}
-                                    className="bg-accent hover:bg-accent-600 text-white px-12 h-14 rounded-2xl font-bold text-lg transition-all"
+                                    className="w-full max-w-full whitespace-normal text-center bg-accent hover:bg-accent-600 text-white px-3 h-auto min-h-14 py-3 rounded-2xl font-bold text-lg leading-tight transition-all"
                                 >
                                     Ücretsiz Danışmanlık Al
                                 </Button>

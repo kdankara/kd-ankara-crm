@@ -94,7 +94,7 @@ export default function CankayaPage() {
         <section className="bg-slate-900 text-white pt-16 pb-20 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
           <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center relative z-10">
-            <div>
+            <div className="min-w-0">
               <div className="inline-flex items-center gap-2 bg-amber-500/10 text-amber-400 px-3.5 py-1.5 rounded-full text-xs font-semibold mb-6 border border-amber-500/20">
                 <MapPin className="w-4 h-4" /> Çankaya Kentsel Dönüşüm Danışmanlığı
               </div>
@@ -140,7 +140,7 @@ export default function CankayaPage() {
             </div>
 
             {/* Lead Formu */}
-            <div id="on-analiz-form" className="w-full">
+            <div id="on-analiz-form" className="w-full min-w-0">
               <OnAnalizWizard />
             </div>
           </div>

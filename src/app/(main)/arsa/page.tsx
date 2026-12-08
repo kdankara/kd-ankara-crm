@@ -146,12 +146,12 @@ export default function Land() {
                         </p>
                         <div className="flex flex-col sm:flex-row gap-6 justify-center">
                             <Link href="/on-analiz">
-                                <Button className="bg-accent hover:bg-accent-600 text-white text-xl font-bold h-16 px-12 rounded-2xl shadow-2xl shadow-accent/30">
+                                <Button className="w-full max-w-full sm:w-auto bg-accent hover:bg-accent-600 text-white text-xl font-bold h-16 px-12 rounded-2xl shadow-2xl shadow-accent/30">
                                     Ücretsiz Expertiz Raporu Al
                                 </Button>
                             </Link>
                             <Link href="/iletisim">
-                                <Button variant="outline" className="text-xl font-bold h-16 px-12 rounded-2xl border-primary-200 text-primary-900 hover:bg-primary-50">
+                                <Button variant="outline" className="w-full max-w-full sm:w-auto text-xl font-bold h-16 px-12 rounded-2xl border-primary-200 text-primary-900 hover:bg-primary-50">
                                     Bizi Arayın
                                 </Button>
                             </Link>
