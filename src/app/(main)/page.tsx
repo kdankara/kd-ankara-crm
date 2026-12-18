@@ -150,7 +150,7 @@ export default function Home() {
                                     </Button>
                                 </Link>
 
-                                <Link href="#hero-analysis-form" className="sm:hidden">
+                                <Link href="#hero-analysis-form-mobile" className="sm:hidden">
                                     <Button
                                         size="lg"
                                         className="bg-gradient-to-b from-[#f97316] to-[#d9530f] text-white font-bold h-13 px-8 rounded-md border border-orange-300/30 w-full"
@@ -721,7 +721,7 @@ export default function Home() {
             {/* =====================================================
                 ÜCRETSİZ ÖN ANALİZ FORM BÖLÜMÜ (CRM BAĞLANTILI)
             ====================================================== */}
-            <section id="hero-analysis-form" className="py-20 bg-gradient-to-b from-[#0b1d3a] to-[#10294e] text-white scroll-mt-20 border-b border-slate-300/20">
+            <section id="hero-analysis-form" className="py-20 pb-32 sm:pb-20 bg-gradient-to-b from-[#0b1d3a] to-[#10294e] text-white scroll-mt-20 border-b border-slate-300/20">
                 <div className="container mx-auto px-4">
                     <div className="grid lg:grid-cols-12 gap-12 items-center max-w-6xl mx-auto">
                         <div className="lg:col-span-5">
@@ -746,7 +746,7 @@ export default function Home() {
                             </div>
                         </div>
 
-                        <div className="min-w-0 lg:col-span-7 text-gray-900">
+                        <div id="hero-analysis-form-mobile" className="min-w-0 lg:col-span-7 text-gray-900 scroll-mt-24 lg:scroll-mt-20">
                             <HomepageAnalysisForm />
                         </div>
                     </div>
